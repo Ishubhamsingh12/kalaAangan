@@ -1,0 +1,2527 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KalaAangan — Artistry for Every Corner of Home | Handcrafted Home Decor India</title>
+  <meta name="description" content="Buy home decor artifacts online India at KalaAangan. Shop handcrafted Moradabad brass showpieces, Khurja ceramic vases, Jaipur wall mirrors & Vastu-friendly decor from ₹599 to ₹7,999 with Free Insured Shipping & COD.">
+  <meta name="theme-color" content="#1C1917">
+
+  <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN with KalaAangan Design Tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#1C1917',
+            espressoSoft: '#292524',
+            ivory: '#FAF7F2',
+            ivoryWarm: '#F3ECE1',
+            brass: '#C58B43',
+            brassDark: '#A6702D',
+            borderWarm: '#E7DED2',
+            muted: '#57534E'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 4px 20px rgba(28, 25, 23, 0.06)',
+            elevated: '0 16px 40px rgba(28, 25, 23, 0.12)'
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-ivory text-espresso font-sans antialiased selection:bg-brass/20 selection:text-espresso overflow-x-hidden">
+
+  <!-- =========================================================================
+       ANNOUNCEMENT BAR (Hidden on Distraction-Free Landing & Admin Views)
+       ========================================================================= -->
+  <div id="announcementBar" class="bg-espresso text-ivory text-xs sm:text-sm py-2.5 px-4 border-b border-brass/25">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-center">
+      <span>New Curated Collection: <strong class="text-white font-semibold">Flat 20% Off Your First Order</strong> + Free Pan-India Insured Shipping &amp; COD</span>
+      <button type="button" onclick="navigateTo('landing')" class="text-brass font-bold hover:underline inline-flex items-center gap-1 cursor-pointer">
+        Claim Offer <span aria-hidden="true">&rarr;</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       STICKY NAVIGATION BAR (Adapts to Standard, Minimal Landing, or Admin)
+       ========================================================================= -->
+  <header id="siteHeader" class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-borderWarm transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-[74px] gap-4">
+
+        <!-- Brand Logo -->
+        <button type="button" onclick="navigateTo('home')" class="flex items-center gap-3 text-left group cursor-pointer focus:outline-none">
+          <span class="w-10 h-10 rounded-full bg-espresso text-brass border border-brass flex items-center justify-center font-display font-bold text-base tracking-wider shadow-sm group-hover:scale-105 transition-transform">
+            KA
+          </span>
+          <span>
+            <strong class="block font-display text-xl sm:text-2xl font-semibold tracking-tight text-espresso leading-none">KalaAangan</strong>
+            <span class="block text-[11px] text-muted tracking-wide mt-0.5">Artistry for Every Corner of Home</span>
+          </span>
+        </button>
+
+        <!-- Standard Desktop Navigation -->
+        <nav id="desktopNav" class="hidden md:flex items-center gap-6 lg:gap-7" aria-label="Primary Navigation">
+          <button type="button" data-nav="home" onclick="navigateTo('home')" class="nav-link text-sm font-medium text-espresso hover:text-brassDark transition-colors py-2">Home</button>
+          <button type="button" data-nav="collections" onclick="navigateTo('collections')" class="nav-link text-sm font-medium text-espresso hover:text-brassDark transition-colors py-2">Collections</button>
+          <button type="button" data-nav="about" onclick="navigateTo('about')" class="nav-link text-sm font-medium text-espresso hover:text-brassDark transition-colors py-2">Our Craft</button>
+          <button type="button" data-nav="blog" onclick="navigateTo('blog')" class="nav-link text-sm font-medium text-espresso hover:text-brassDark transition-colors py-2">Styling Journal</button>
+          <button type="button" data-nav="contact" onclick="navigateTo('contact')" class="nav-link text-sm font-medium text-espresso hover:text-brassDark transition-colors py-2">Contact</button>
+          <button type="button" onclick="navigateTo('landing')" class="bg-brass hover:bg-brassDark text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm transition-all hover:-translate-y-0.5">
+            20% Off Offer
+          </button>
+        </nav>
+
+        <!-- Minimal Distraction-Free Header Actions (Active ONLY on Landing Page) -->
+        <div id="landingHeaderActions" class="hidden items-center gap-4">
+          <span class="hidden lg:inline-flex items-center gap-1.5 text-xs font-semibold text-muted bg-ivoryWarm px-3 py-1.5 rounded-full border border-borderWarm">
+            <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+            100% Transit-Damage Replacement &bull; COD Available
+          </span>
+          <button type="button" onclick="navigateTo('home')" class="text-xs sm:text-sm font-medium text-muted hover:text-espresso underline underline-offset-4">
+            Main Store
+          </button>
+          <button type="button" onclick="scrollToReserveForm()" class="bg-brass hover:bg-brassDark text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-lg transition-colors">
+            Claim 20% Off
+          </button>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button type="button" id="mobileMenuBtn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-lg border border-borderWarm text-espresso hover:bg-ivoryWarm focus:outline-none" aria-label="Toggle Menu" aria-expanded="false">
+          <svg id="hamburgerIcon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="closeMenuIcon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Drawer -->
+    <div id="mobileNavDrawer" class="hidden md:hidden bg-ivory border-t border-borderWarm px-4 py-4 shadow-elevated">
+      <div class="flex flex-col gap-2">
+        <button type="button" onclick="navigateTo('home')" class="text-left px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-ivoryWarm">Home</button>
+        <button type="button" onclick="navigateTo('collections')" class="text-left px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-ivoryWarm">Collections</button>
+        <button type="button" onclick="navigateTo('about')" class="text-left px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-ivoryWarm">Our Craft</button>
+        <button type="button" onclick="navigateTo('blog')" class="text-left px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-ivoryWarm">Styling Journal</button>
+        <button type="button" onclick="navigateTo('contact')" class="text-left px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-ivoryWarm">Contact</button>
+        <button type="button" onclick="navigateTo('landing')" class="mt-2 bg-brass hover:bg-brassDark text-white text-center px-4 py-3 rounded-lg text-sm font-semibold">
+          Claim 20% Off First Order
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       DYNAMIC MULTI-VIEW MAIN CONTAINER
+       ========================================================================= -->
+  <main id="appRoot" class="min-h-[70vh]"></main>
+
+  <!-- =========================================================================
+       SITE FOOTER (Hidden on Admin View)
+       ========================================================================= -->
+  <footer id="siteFooter" class="bg-espresso text-stone-300 border-t-4 border-brass">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+
+        <!-- Brand Bio -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-full bg-espressoSoft text-brass border border-brass flex items-center justify-center font-display font-bold text-base">KA</span>
+            <div>
+              <strong class="block font-display text-xl text-ivory leading-none">KalaAangan</strong>
+              <span class="block text-[11px] text-brass mt-0.5">Artistry for Every Corner of Home</span>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed text-stone-400">
+            Affordable luxury home decor in India—partnering directly with master artisans in Moradabad, Khurja, and Jaipur to craft heirloom brass showpieces, kiln-fired ceramic vases, and sculptural accents for modern Indian homes.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="text-xs border border-brass/45 text-brass px-2.5 py-1 rounded-md">Insured Pan-India Delivery</span>
+            <span class="text-xs border border-brass/45 text-brass px-2.5 py-1 rounded-md">COD &amp; UPI Available</span>
+          </div>
+        </div>
+
+        <!-- Shop Collections -->
+        <div>
+          <h4 class="font-display text-lg text-ivory mb-4">Shop Collections</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><button type="button" onclick="navigateTo('collections', { category: 'Brass & Idols' })" class="hover:text-brass transition-colors">Handcrafted Brass &amp; Idols</button></li>
+            <li><button type="button" onclick="navigateTo('collections', { category: 'Ceramic Vases' })" class="hover:text-brass transition-colors">Ceramic Vases &amp; Planters</button></li>
+            <li><button type="button" onclick="navigateTo('collections', { category: 'Wall Decor' })" class="hover:text-brass transition-colors">Wall Hangings &amp; Mirrors</button></li>
+            <li><button type="button" onclick="navigateTo('collections', { category: 'Tabletop Sculptures' })" class="hover:text-brass transition-colors">Tabletop Sculptures</button></li>
+            <li><button type="button" onclick="navigateTo('collections', { category: 'Lamps & Holders' })" class="hover:text-brass transition-colors">Ambient Lamps &amp; Holders</button></li>
+          </ul>
+        </div>
+
+        <!-- Explore -->
+        <div>
+          <h4 class="font-display text-lg text-ivory mb-4">Explore KalaAangan</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><button type="button" onclick="navigateTo('about')" class="hover:text-brass transition-colors">Our Artisan Heritage</button></li>
+            <li><button type="button" onclick="navigateTo('blog')" class="hover:text-brass transition-colors">Home Styling Journal</button></li>
+            <li><button type="button" onclick="navigateTo('landing')" class="hover:text-brass transition-colors">First-Order 20% Off Offer</button></li>
+            <li><button type="button" onclick="navigateTo('contact')" class="hover:text-brass transition-colors">Bulk &amp; Housewarming Gifting</button></li>
+            <li><button type="button" onclick="navigateTo('admin')" class="text-brass hover:underline font-medium">Admin Portal</button></li>
+          </ul>
+        </div>
+
+        <!-- Studio Details -->
+        <div>
+          <h4 class="font-display text-lg text-ivory mb-4">Studio &amp; Concierge</h4>
+          <ul class="space-y-2.5 text-sm text-stone-400">
+            <li>KalaAangan Design Studio, Mehrauli-Gurgaon Road, Delhi NCR 110030</li>
+            <li>Care Desk: <span class="text-ivory">+91 98110 44290</span> (Mon–Sat, 10 AM – 7 PM IST)</li>
+            <li>Email: <span class="text-ivory">concierge@kalaaangan.in</span></li>
+            <li>Delivering across Delhi NCR, Mumbai, Bengaluru, Pune, Hyderabad, Jaipur, Ahmedabad, Chandigarh &amp; 19,000+ Pincodes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-400">
+        <p>&copy; 2026 KalaAangan Artisanal Decor Pvt. Ltd. All rights reserved.</p>
+        <p>Crafted in India &bull; 100% Breakage-Free Transit Replacement Guarantee</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       QUICK VIEW + DIMENSIONS & ARTISAN CARE GUIDE MODAL
+       ========================================================================= -->
+  <div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-ivory rounded-2xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-elevated border border-borderWarm relative">
+      <button type="button" onclick="closeProductModal()" class="absolute top-3.5 right-3.5 z-10 w-9 h-9 rounded-full bg-white/95 border border-borderWarm text-espresso hover:bg-espresso hover:text-ivory flex items-center justify-center text-xl font-bold transition-colors cursor-pointer" aria-label="Close modal">
+        &times;
+      </button>
+
+      <div id="modalBody" class="grid grid-cols-1 md:grid-cols-2">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       TOAST NOTIFICATION BANNER (Replaces alert())
+       ========================================================================= -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none max-w-sm"></div>
+
+  <!-- =========================================================================
+       COMPLETE APPLICATION DATA & CLIENT-SIDE ENGINE
+       ========================================================================= -->
+  <script>
+    'use strict';
+
+    /* -------------------------------------------------------------------------
+       1. CATALOG DATA: 12 Handcrafted Indian Home Decor Artifacts (₹599 – ₹7,499)
+       ------------------------------------------------------------------------- */
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: 'Dhyana Solid Brass Buddha Idol',
+        category: 'Brass & Idols',
+        price: 4499,
+        mrp: 5499,
+        badge: 'Vastu Friendly',
+        origin: 'Moradabad, Uttar Pradesh',
+        material: '100% Sand-Cast Antique Brass',
+        shortDesc: 'Serene sand-cast antique brass meditative Buddha crafted for calm foyers and console tables.',
+        description: 'Hand-poured by fourth-generation artisans in Moradabad using traditional sand-casting methods. Finished with an heirloom patina that brings quiet Vastu harmony to living room consoles, entryways, and study nooks.',
+        dimensions: {
+          'Compact': '12 × 9 × 16 cm (1.1 kg)',
+          'Standard': '16 × 12 × 22 cm (2.1 kg)',
+          'Large': '21 × 15 × 29 cm (3.8 kg)',
+          'Statement Piece': '28 × 20 × 38 cm (6.4 kg)'
+        },
+        careGuide: 'Dust gently with a dry microfibre cloth. Avoid chemical polishes to preserve the hand-applied antique patina; use mild lemon and baking soda only on unlacquered highlights.',
+        image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 2,
+        name: 'Noor Hammered Brass Urli Bowl',
+        category: 'Brass & Idols',
+        price: 1899,
+        mrp: 2499,
+        badge: 'Handcrafted Brass',
+        origin: 'Moradabad, Uttar Pradesh',
+        material: 'Heavy-Gauge Hand-Hammered Brass',
+        shortDesc: 'Traditional floating-flower urli with hand-beaten dimpled texture for welcoming Indian entryways.',
+        description: 'Designed for Indian entryway decoration and festive styling, the Noor Urli features intricate hand-hammered facets that catch candlelight on water. Ideal for floating mogra petals, rose buds, and soy tealights.',
+        dimensions: {
+          'Compact': '20 cm dia × 7 cm H',
+          'Standard': '28 cm dia × 9 cm H',
+          'Large': '36 cm dia × 11 cm H',
+          'Statement Piece': '45 cm dia × 14 cm H'
+        },
+        careGuide: 'Wipe dry immediately after emptying water to prevent mineral water spots. Apply a thin drop of coconut oil every few months to maintain a warm burnished glow.',
+        image: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 3,
+        name: 'Kashi Fluted Matte Ceramic Vase',
+        category: 'Ceramic Vases',
+        price: 1499,
+        mrp: 1999,
+        badge: 'Kiln-Fired Ceramic',
+        origin: 'Khurja, Uttar Pradesh',
+        material: 'High-Fired Stoneware Ceramic',
+        shortDesc: 'Minimalist ribbed ivory stoneware vase suited for dried pampas, eucalyptus, or fresh blooms.',
+        description: 'Wheel-thrown and kiln-fired at 1200°C in Khurja, this ribbed matte stoneware vase bridges modern minimalist interiors with tactile Indian pottery heritage. Waterproof interior glaze makes it suitable for fresh stems.',
+        dimensions: {
+          'Compact': '11 × 11 × 18 cm',
+          'Standard': '14 × 14 × 25 cm',
+          'Large': '18 × 18 × 32 cm',
+          'Statement Piece': '22 × 22 × 42 cm'
+        },
+        careGuide: 'Wash gently with lukewarm water and mild liquid soap. Wipe the matte exterior with a damp soft sponge and avoid abrasive scrubbers.',
+        image: 'https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 4,
+        name: 'Aravalli Terracotta & Glaze Planter',
+        category: 'Ceramic Vases',
+        price: 1299,
+        mrp: 1699,
+        badge: 'Artisan Made',
+        origin: 'Khurja, Uttar Pradesh',
+        material: 'Dual-Tone Glazed Stoneware',
+        shortDesc: 'Raw earthy base paired with a warm alabaster glaze and drainage saucer for indoor foliage.',
+        description: 'Built for urban apartments in Mumbai, Bengaluru, and Delhi NCR, this breathable stoneware planter elevates fiddle leaf figs, snake plants, and peace lilies while protecting wood surfaces.',
+        dimensions: {
+          'Compact': '13 cm dia × 12 cm H',
+          'Standard': '17 cm dia × 16 cm H',
+          'Large': '22 cm dia × 20 cm H',
+          'Statement Piece': '28 cm dia × 26 cm H'
+        },
+        careGuide: 'Clean the glazed top with a damp cloth. Keep the detachable ceramic saucer dry when placed directly on solid wood furniture.',
+        image: 'https://images.unsplash.com/photo-1485955900006-10f4d324d415?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 5,
+        name: 'Surya Hand-Forged Brass Sunburst Mirror',
+        category: 'Wall Decor',
+        price: 5899,
+        mrp: 7299,
+        badge: 'Handcrafted Brass',
+        origin: 'Jaipur, Rajasthan',
+        material: 'Forged Brass Frame & Bevelled Glass',
+        shortDesc: 'Architectural sunburst accent mirror that expands natural light in living rooms and foyers.',
+        description: 'Individually hand-soldered brass rays radiate around a distortion-free bevelled mirror. A commanding wall focal point crafted by Jaipur metalwork artisans to anchor sofas, dining buffets, or entryway consoles.',
+        dimensions: {
+          'Compact': '40 cm outer dia',
+          'Standard': '55 cm outer dia',
+          'Large': '70 cm outer dia',
+          'Statement Piece': '90 cm outer dia'
+        },
+        careGuide: 'Spray glass cleaner onto a lint-free cloth rather than directly onto the mirror so liquid does not seep behind the brass bezel.',
+        image: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 6,
+        name: 'Mandala Carved Mango Wood Wall Panel',
+        category: 'Wall Decor',
+        price: 3699,
+        mrp: 4599,
+        badge: 'Artisan Made',
+        origin: 'Jaipur & Jodhpur, Rajasthan',
+        material: 'Seasoned Mango Wood & Brass Inlay',
+        shortDesc: 'Hand-chiseled geometric lotus relief panel with muted espresso finish and antique brass accents.',
+        description: 'Carved from sustainably sourced seasoned mango wood, this tactile wall sculpture adds warmth to neutral plaster walls without visual clutter. Arrives with concealed brass keyhole mounts for flush hanging.',
+        dimensions: {
+          'Compact': '35 × 35 × 2.5 cm',
+          'Standard': '50 × 50 × 3 cm',
+          'Large': '68 × 68 × 3.5 cm',
+          'Statement Piece': '90 × 90 × 4 cm'
+        },
+        careGuide: 'Dust with a soft natural bristle brush to clear carved grooves. Keep away from direct damp walls or harsh afternoon sun.',
+        image: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 7,
+        name: 'Aarav Abstract Sandstone & Brass Knot',
+        category: 'Tabletop Sculptures',
+        price: 1799,
+        mrp: 2299,
+        badge: 'Artisan Made',
+        origin: 'Jaipur, Rajasthan',
+        material: 'Hand-Honed Sandstone & Solid Brass',
+        shortDesc: 'Sculptural interlocking tabletop accent designed for coffee tables, bookshelves, and media units.',
+        description: 'A favourite among interior stylists for bookshelf layering, the Aarav Knot pairs matte Jaipur sandstone with a warm burnished brass ring. An understated housewarming gift under ₹2,000.',
+        dimensions: {
+          'Compact': '14 × 10 × 12 cm',
+          'Standard': '18 × 13 × 15 cm',
+          'Large': '24 × 16 × 20 cm',
+          'Statement Piece': '30 × 20 × 26 cm'
+        },
+        careGuide: 'Wipe dry with a soft cotton cloth. Do not immerse sandstone in water or apply acidic cleaners.',
+        image: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 8,
+        name: 'Vayu Sculptural Ceramic Arch Duo',
+        category: 'Tabletop Sculptures',
+        price: 2199,
+        mrp: 2799,
+        badge: 'Kiln-Fired Ceramic',
+        origin: 'Khurja, Uttar Pradesh',
+        material: 'Textured Speckled Stoneware',
+        shortDesc: 'Nested twin architectural arches in warm oatmeal glaze for contemporary console and shelf styling.',
+        description: 'Display together as an interlocking sculpture or style separately across open floating shelves. The organic speckled stoneware finish softens angular TV units, marble sideboards, and work-from-home desks.',
+        dimensions: {
+          'Compact': '15 × 6 × 17 cm (Set of 2)',
+          'Standard': '20 × 7 × 22 cm (Set of 2)',
+          'Large': '25 × 8 × 28 cm (Set of 2)',
+          'Statement Piece': '32 × 10 × 35 cm (Set of 2)'
+        },
+        careGuide: 'Dust with a dry cloth or wash with mild soap if soiled. Felt pads are pre-fitted at the base to protect glass and wood tabletops.',
+        image: 'https://images.unsplash.com/photo-1581783898377-1c85bf937427?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 9,
+        name: 'Mayura Solid Brass Tabletop Peacock Pair',
+        category: 'Tabletop Sculptures',
+        price: 2999,
+        mrp: 3799,
+        badge: 'Vastu Friendly',
+        origin: 'Moradabad, Uttar Pradesh',
+        material: 'Solid Cast Brass with Etched Plumage',
+        shortDesc: 'Graceful Vastu-aligned brass peacock sculptures symbolizing prosperity, renewal, and warmth.',
+        description: 'Each feather plume is hand-chiseled after casting to create crisp light-catching detail. Styled effortlessly on foyer consoles or paired with coffee table books for a modern Indian heritage aesthetic.',
+        dimensions: {
+          'Compact': '14 × 7 × 16 cm (Pair)',
+          'Standard': '19 × 9 × 22 cm (Pair)',
+          'Large': '25 × 11 × 29 cm (Pair)',
+          'Statement Piece': '32 × 14 × 38 cm (Pair)'
+        },
+        careGuide: 'Wipe periodically with a dry chamois cloth. Store wrapped in cotton flannel if packed away between festive seasons.',
+        image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 10,
+        name: 'Diyaa Perforated Brass Jali Lantern',
+        category: 'Lamps & Holders',
+        price: 2499,
+        mrp: 3199,
+        badge: 'Handcrafted Brass',
+        origin: 'Moradabad, Uttar Pradesh',
+        material: 'Hand-Pierced Antique Brass',
+        shortDesc: 'Mughal-inspired jali hurricane lamp casting warm filigree shadows across evening living spaces.',
+        description: 'Painstakingly hand-pierced by Moradabad craftspeople, the Diyaa Lantern transforms pillar candles or warm LED fairy lights into an atmospheric glow for balconies, dining tables, and festive Diwali evenings.',
+        dimensions: {
+          'Compact': '12 × 12 × 20 cm',
+          'Standard': '15 × 15 × 28 cm',
+          'Large': '19 × 19 × 36 cm',
+          'Statement Piece': '24 × 24 × 48 cm'
+        },
+        careGuide: 'Allow the metal to cool fully after candle use. Remove any wax drips gently using warm water and a wooden spatula rather than sharp metal.',
+        image: 'https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 11,
+        name: 'Tala Hammered Brass Pillar Candle Stand Set',
+        category: 'Lamps & Holders',
+        price: 599,
+        mrp: 899,
+        badge: 'Artisan Made',
+        origin: 'Moradabad, Uttar Pradesh',
+        material: 'Solid Turned Brass (Set of 2)',
+        shortDesc: 'Staggered-height antique brass taper and pillar holders for intimate dining tables and mantels.',
+        description: 'Weighted at the base for stability and balanced in proportion, the Tala candle stands create effortless height layering on dining consoles. An accessible luxury gift under ₹1,000 for housewarmings and anniversaries.',
+        dimensions: {
+          'Compact': '12 cm & 16 cm H',
+          'Standard': '18 cm & 24 cm H',
+          'Large': '24 cm & 30 cm H',
+          'Statement Piece': '30 cm & 38 cm H'
+        },
+        careGuide: 'Wipe clean after each use. Freeze briefly for 15 minutes if melted candle wax adheres to the cup so it pops off cleanly.',
+        image: 'https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=80'
+      },
+      {
+        id: 12,
+        name: 'Zoya Alabaster & Brass Table Lamp',
+        category: 'Lamps & Holders',
+        price: 7499,
+        mrp: 8999,
+        badge: 'Handcrafted Brass',
+        origin: 'Jaipur & Moradabad',
+        material: 'Glazed Ceramic Base, Burnished Brass & Linen Shade',
+        shortDesc: 'Heirloom bedside and console ambient lamp pairing hand-glazed ceramic with warm linen diffusion.',
+        description: 'Engineered with an Indian standard 2-pin braided cotton cord and inline switch, the Zoya Table Lamp brings boutique-hotel warmth to master bedrooms and reading corners. Supports warm 2700K E27 LED bulbs.',
+        dimensions: {
+          'Compact': '22 × 22 × 36 cm',
+          'Standard': '28 × 28 × 46 cm',
+          'Large': '34 × 34 × 56 cm',
+          'Statement Piece': '40 × 40 × 68 cm'
+        },
+        careGuide: 'Unplug before cleaning. Dust the linen shade with a dry lint roller and wipe the brass neck with a soft dry cloth.',
+        image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80'
+      }
+    ];
+
+    /* -------------------------------------------------------------------------
+       2. SEO BLOG ARTICLES (2 Complete 650+ Word Articles with Internal Links)
+       ------------------------------------------------------------------------- */
+    const BLOG_POSTS = [
+      {
+        id: 1,
+        slug: 'how-to-style-handcrafted-home-decor-artifacts-2026',
+        title: 'How to Style Handcrafted Home Decor Artifacts for Living Rooms, Entryways & Shelves in 2026',
+        category: 'Interior Styling',
+        readTime: '6 min read',
+        author: 'Ananya Verma, Lead Interior Stylist',
+        date: '12 Nov 2026',
+        cover: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=80',
+        excerpt: 'Learn designer-approved rules for layering handcrafted showpieces across Indian entryways, floating shelves, and living room consoles without visual clutter.',
+        html: `
+          <p class="mb-5 leading-relaxed">Walk into any thoughtfully designed Indian apartment in 2026 and you will notice an unmistakable shift. Sterile, catalogue-copied rooms are giving way to soulful spaces anchored by tactile, story-rich objects. Whether you live in a compact Bengaluru high-rise, a sunlit Pune flat, or an independent Delhi NCR home, knowing how to curate <strong class="text-espresso">handcrafted showpieces for living room</strong> spaces makes the difference between a cluttered shelf and an editorial sanctuary.</p>
+
+          <p class="mb-6 leading-relaxed">In this comprehensive guide, we break down the biggest <strong class="text-espresso">home decor trends 2026 India</strong> is embracing, share actionable <strong class="text-espresso">Indian entryway decoration ideas</strong>, and walk you step-by-step through <strong class="text-espresso">how to style living room shelves with artifacts</strong> that reflect both heritage and contemporary restraint.</p>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">1. Minimalist vs Traditional Home Styling: The 2026 Indian Sweet Spot</h2>
+          <p class="mb-4 leading-relaxed">For years, homeowners felt forced to pick sides in the <strong class="text-espresso">minimalist vs traditional home styling</strong> debate. Minimalism often felt cold and impersonal for Indian family life, while overly ornate traditional interiors felt heavy and hard to dust. In 2026, the defining aesthetic among the <strong class="text-espresso">best home decoration brands India</strong> has to offer is <em>Warm Artisanal Minimalism</em>.</p>
+          <p class="mb-6 leading-relaxed">The formula is straightforward: keep your walls, sofas, and major architectural surfaces calm—think warm alabaster ivory, sand, muted terracotta, or walnut wood—and let two or three heirloom-grade <strong class="text-espresso">modern Indian home decor showpieces</strong> command attention. A single sand-cast Moradabad brass sculpture or a wheel-thrown Khurja stoneware vessel carries far more presence than ten mass-produced plastic trinkets.</p>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">2. Indian Entryway Decoration Ideas That Set the Mood Instantly</h2>
+          <p class="mb-4 leading-relaxed">Your foyer or entryway console is your home’s handshake. Even if your urban apartment opens directly into the living room, a slim 12-inch wooden console can establish a graceful transition zone between the bustle outside and your sanctuary within.</p>
+
+          <h3 class="font-display text-xl text-espresso mt-5 mb-2">The Three-Layer Foyer Formula</h3>
+          <ul class="list-disc pl-6 space-y-2.5 mb-5 text-muted">
+            <li><strong class="text-espresso">The Vertical Anchor:</strong> Hang a statement wall piece—such as a hand-forged brass sunburst mirror or a carved wooden mandala panel—at eye level (roughly 15–20 cm above the console top). Mirrors bounce precious natural daylight into compact urban corridors.</li>
+            <li><strong class="text-espresso">The Welcoming Centerpiece:</strong> Place a hammered brass urli filled with water and floating mogra or rose petals, or choose <strong class="text-espresso">Vastu friendly decorative items online</strong> like a serene brass Dhyana Buddha facing inward to invite calm, auspicious energy.</li>
+            <li><strong class="text-espresso">The Functional Accent:</strong> Balance the opposite side with a textured ceramic vase holding dried eucalyptus stems and a small brass catch-all dish for everyday keys.</li>
+          </ul>
+          <p class="mb-6 leading-relaxed">Ready to build your foyer focal point? Explore our curated <button type="button" onclick="navigateTo('collections', { category: 'Brass & Idols' })" class="text-brassDark font-semibold underline underline-offset-2 hover:text-espresso">Handcrafted Brass &amp; Idols collection</button> or our architectural <button type="button" onclick="navigateTo('collections', { category: 'Wall Decor' })" class="text-brassDark font-semibold underline underline-offset-2 hover:text-espresso">Statement Wall Decor pieces</button>.</p>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">3. How to Style Living Room Shelves with Artifacts Like an Interior Designer</h2>
+          <p class="mb-4 leading-relaxed">Open shelving, TV media units, and built-in crockery niches are the trickiest spots to style well. When every object sits at the exact same height, the eye has nowhere to rest. Follow these three interior stylist principles whenever you refresh your shelves:</p>
+
+          <h3 class="font-display text-xl text-espresso mt-5 mb-2">Apply the Visual Triangle &amp; Rule of Odds</h3>
+          <p class="mb-4 leading-relaxed">Group objects in threes rather than pairs, varying their heights so the peaks form an imaginary triangle. For example, pair a tall ribbed matte ceramic vase (30 cm) with a stack of two linen-bound hardcover books topped by an abstract sandstone and brass knot (15 cm), and finish with a low hammered candle holder (10 cm).</p>
+
+          <h3 class="font-display text-xl text-espresso mt-5 mb-2">Mix Opposing Craft Textures</h3>
+          <p class="mb-4 leading-relaxed">Contrast creates quiet luxury. Avoid lining up five glossy metal artifacts in a single row. Instead, juxtapose burnished Moradabad brass against chalky matte Khurja ceramic, woven cane trays, and seasoned mango wood. That tactile rhythm is the unmistakable signature of <strong class="text-espresso">affordable luxury home decor India</strong> homeowners cherish.</p>
+
+          <h3 class="font-display text-xl text-espresso mt-5 mb-2">Respect Negative Space</h3>
+          <p class="mb-6 leading-relaxed">Leave at least 30% of every shelf intentionally empty. Breathing room frames your handcrafted artifacts like gallery sculptures—and makes weekly dusting effortless.</p>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">4. Coffee Table Styling &amp; Thoughtful Housewarming Gifting</h2>
+          <p class="mb-4 leading-relaxed">On a living room coffee table, anchor your vignette with a rectangular brass or wooden tray to keep remotes tidy. Inside the tray, place one sculptural tabletop accent, a scented candle inside a brass holder, and a compact ceramic bud vase. When guests drop by, the entire tray lifts away in two seconds to make space for chai and snacks.</p>
+          <p class="mb-6 leading-relaxed">If you are searching for <strong class="text-espresso">housewarming gift ideas under 2000 India</strong>, versatile tabletop accents—like a hammered brass urli, a ribbed matte ceramic vase, or a sandstone brass knot—fit effortlessly into any decor palette without forcing the recipient to redesign their living room.</p>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">Start Curating Your Corner with KalaAangan</h2>
+          <p class="mb-4 leading-relaxed">When you <strong class="text-espresso">buy home decor artifacts online India</strong>, pay close attention to exact dimensions, artisan origin, and breakage-free transit packaging. Every KalaAangan artifact ships in 5-ply honeycomb protection backed by our 100% transit-damage replacement guarantee.</p>
+          <p class="leading-relaxed">Browse our full <button type="button" onclick="navigateTo('collections')" class="text-brassDark font-semibold underline underline-offset-2 hover:text-espresso">KalaAangan Curated Collections</button> to compare sizes for your home, or <button type="button" onclick="navigateTo('landing')" class="text-brassDark font-semibold underline underline-offset-2 hover:text-espresso">claim our Flat 20% Off First-Order Launch Offer</button> with Free Insured Shipping and Cash on Delivery today.</p>
+        `
+      },
+      {
+        id: 2,
+        slug: 'brass-vs-ceramic-vs-terracotta-care-guide-indian-homes',
+        title: 'Brass vs. Ceramic vs. Terracotta: How to Choose & Care for Decorative Artifacts in Indian Homes',
+        category: 'Craft & Care Guide',
+        readTime: '7 min read',
+        author: 'Raghav Mehta, Craft Curator',
+        date: '28 Nov 2026',
+        cover: 'https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1100&q=80',
+        excerpt: 'A practical Indian homeowner’s handbook comparing solid brass, kiln-fired ceramic, and terracotta—covering durability, monsoon care, Vastu placement, and cleaning.',
+        html: `
+          <p class="mb-5 leading-relaxed">Choosing the right material is just as important as choosing the right silhouette when you <strong class="text-espresso">buy home decor artifacts online India</strong>. Indian homes experience dramatic seasonal shifts—from scorching dry summers in Jaipur, Ahmedabad, and Delhi NCR to high coastal humidity in Mumbai and monsoon dampness in Bengaluru and Pune. Each traditional Indian craft medium responds differently to light, moisture, and daily living.</p>
+
+          <p class="mb-6 leading-relaxed">Whether you are comparing <strong class="text-espresso">brass decorative items India</strong> artisans cast in Moradabad, browsing <strong class="text-espresso">ceramic vases online India</strong> from Khurja kilns, or admiring earthy terracotta pottery, this guide helps you choose the ideal material for every room—and shows you exactly <strong class="text-espresso">how to clean brass decor at home</strong> without stripping away its heirloom finish.</p>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">1. Handcrafted Solid Brass: Heirloom Warmth &amp; Generational Durability</h2>
+          <p class="mb-4 leading-relaxed">Sourced predominantly from Moradabad’s centuries-old metalworking workshops, solid sand-cast brass is virtually indestructible. Unlike hollow plated resin lookalikes that chip or peel after a single humid monsoon, authentic solid brass ages gracefully into a deeper, richer antique patina over decades.</p>
+
+          <h3 class="font-display text-xl text-espresso mt-5 mb-2">Where Brass Shines Best</h3>
+          <ul class="list-disc pl-6 space-y-2.5 mb-5 text-muted">
+            <li><strong class="text-espresso">Entryways &amp; Pooja Corners:</strong> Brass urlis, hand-pierced jali lanterns, and meditative idols are top picks among <strong class="text-espresso">Vastu friendly decorative items online</strong> because warm golden-metal tones invite brightness and grounded energy into north-east and east-facing zones.</li>
+            <li><strong class="text-espresso">Dimly Lit Living Room Alcoves:</strong> Hand-hammered brass catches warm 2700K ambient lighting and bounces gentle shimmer into shadowy corners.</li>
+          </ul>
+
+          <h3 class="font-display text-xl text-espresso mt-5 mb-2">How to Clean Brass Decor at Home Safely</h3>
+          <p class="mb-6 leading-relaxed">First, identify whether your piece carries an <em>antique/lacquered finish</em> or a <em>raw polished finish</em>. For antique-patina idols and showpieces, avoid aggressive commercial abrasive powders—they strip away the intentional dark shading inside carved reliefs. Simply wipe weekly with a dry microfibre cloth. For raw brass urlis that develop water-line oxidation marks, rub gently with half a fresh lemon dipped in a pinch of baking soda, rinse with lukewarm water, and <strong class="text-espresso">wipe completely dry immediately</strong> with a soft cotton towel. Buffing with two drops of coconut oil slows down monsoon tarnishing dramatically.</p>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">2. Kiln-Fired Stoneware Ceramic: Modern Calm &amp; Coastal Resilience</h2>
+          <p class="mb-4 leading-relaxed">High-fired stoneware ceramics crafted in Khurja are heated past 1200°C, vitrifying the clay into a dense, chip-resistant body. When finished with a waterproof interior glaze, stoneware vases hold fresh flowers and water effortlessly without sweating rings onto teak sideboards.</p>
+
+          <h3 class="font-display text-xl text-espresso mt-5 mb-2">Where Ceramic Shines Best</h3>
+          <ul class="list-disc pl-6 space-y-2.5 mb-5 text-muted">
+            <li><strong class="text-espresso">Living Room Shelves &amp; Dining Tables:</strong> Matte alabaster ivory, speckled oatmeal, and warm stone glazes soften heavy dark-wood furniture and counterbalance metallic brass accents.</li>
+            <li><strong class="text-espresso">Coastal Metro Apartments:</strong> Stoneware never rusts or oxidizes in salty sea air, making it a favourite across Mumbai, Chennai, Kochi, and Goa residences.</li>
+          </ul>
+
+          <h3 class="font-display text-xl text-espresso mt-5 mb-2">Caring for Glazed &amp; Matte Ceramic Vases</h3>
+          <p class="mb-6 leading-relaxed">Rinse ceramic vessels with lukewarm water and mild liquid soap every two weeks. For narrow-necked vases, swirl a spoonful of uncooked rice with warm soapy water inside to lift dried flower residue effortlessly. Always check that felt pads sit cleanly under unglazed stoneware bases so marble and glass tabletops stay scratch-free.</p>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">3. Natural Terracotta: Earthy Breathability &amp; Organic Warmth</h2>
+          <p class="mb-4 leading-relaxed">Low-fired terracotta clay brings unmistakable tactile warmth to sunlit lounges, covered verandahs, and bohemian-minimalist corners. Because terracotta is naturally porous, plant roots breathe freely inside terracotta-based planters.</p>
+          <p class="mb-6 leading-relaxed">Keep in mind that unglazed terracotta absorbs water and can leave damp marks on polished wood if placed without a glazed drainage saucer. Reserve raw terracotta for dry botanical arrangements—such as dried palm spears or pampas—or select dual-tone stoneware planters with a sealed interior like our Aravalli series.</p>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">Quick Material Decision Matrix for Modern Indian Homes</h2>
+          <ul class="list-disc pl-6 space-y-2.5 mb-6 text-muted">
+            <li><strong class="text-espresso">Choose Solid Brass</strong> for foyer centerpieces, festive candle lighting, Vastu-aligned entryways, and heirloom housewarming gifts built to last generations.</li>
+            <li><strong class="text-espresso">Choose Kiln-Fired Ceramic</strong> for fresh-flower vases, sculptural bookshelf layering, coastal humidity, and effortless modern minimalism.</li>
+            <li><strong class="text-espresso">Choose Terracotta &amp; Carved Wood</strong> for sunlit balconies, earthy living rooms, and grounding stark white walls with natural grain.</li>
+          </ul>
+
+          <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-8 mb-3">Build a Balanced Collection That Lasts</h2>
+          <p class="mb-4 leading-relaxed">The most inviting homes recognized by the <strong class="text-espresso">best home decoration brands India</strong> celebrates never rely on just one material. Pairing a matte Khurja ceramic vase beside a hand-forged Moradabad brass candle holder creates immediate architectural depth. Explore KalaAangan’s <button type="button" onclick="navigateTo('collections', { category: 'Ceramic Vases' })" class="text-brassDark font-semibold underline underline-offset-2 hover:text-espresso">Ceramic Vases &amp; Planters</button> and <button type="button" onclick="navigateTo('collections', { category: 'Lamps & Holders' })" class="text-brassDark font-semibold underline underline-offset-2 hover:text-espresso">Brass Lamps &amp; Candle Holders</button> to craft your signature pairing.</p>
+          <p class="leading-relaxed">Ready to bring authentic Indian craftsmanship home? Visit our <button type="button" onclick="navigateTo('landing')" class="text-brassDark font-semibold underline underline-offset-2 hover:text-espresso">New Curated Collection Launch Page</button> to reserve your first artifact with <strong class="text-espresso">Flat 20% Off + Free Pan-India Insured Shipping</strong>.</p>
+        `
+      }
+    ];
+
+    /* -------------------------------------------------------------------------
+       3. LOCALSTORAGE STATE MANAGER (Pre-Seeded Realistic Data + Persistence)
+       ------------------------------------------------------------------------- */
+    const STORAGE_KEYS = {
+      LEADS: 'kalaaangan_leads_v1',
+      CONVERSIONS: 'kalaaangan_conversions_v1',
+      CONTACTS: 'kalaaangan_contacts_v1',
+      ADMIN_AUTH: 'kalaaangan_admin_session_v1',
+      DEADLINE: 'kalaaangan_offer_deadline_v1'
+    };
+
+    function seedInitialStorage() {
+      if (!localStorage.getItem(STORAGE_KEYS.LEADS)) {
+        const seedLeads = [
+          {
+            id: 101,
+            fullName: 'Anjali Deshpande',
+            email: 'anjali.deshpande@example.in',
+            stylePreference: 'Traditional Brass & Heritage',
+            sourcePage: 'homepage',
+            promoCode: 'KALA15',
+            createdAt: '04 Dec 2026, 06:15 PM'
+          },
+          {
+            id: 102,
+            fullName: 'Vikramaditya Nair',
+            email: 'vikram.nair@example.in',
+            stylePreference: 'Both',
+            sourcePage: 'blog-how-to-style-handcrafted-home-decor-artifacts-2026',
+            promoCode: 'KALA15',
+            createdAt: '05 Dec 2026, 11:40 AM'
+          }
+        ];
+        localStorage.setItem(STORAGE_KEYS.LEADS, JSON.stringify(seedLeads));
+      }
+
+      if (!localStorage.getItem(STORAGE_KEYS.CONVERSIONS)) {
+        const seedConversions = [
+          {
+            id: 201,
+            orderRef: 'KA-2026-4821',
+            fullName: 'Meera Kapoor',
+            email: 'meera.kapoor@example.in',
+            phone: '9811456720',
+            category: 'Brass & Idols',
+            itemName: 'Dhyana Solid Brass Buddha Idol',
+            sizeVariant: 'Standard',
+            cityPincode: 'Gurugram, 122002',
+            paymentPreference: 'UPI on Delivery',
+            status: 'Confirmed',
+            createdAt: '05 Dec 2026, 02:20 PM'
+          },
+          {
+            id: 202,
+            orderRef: 'KA-2026-7394',
+            fullName: 'Siddharth Kulkarni',
+            email: 'siddharth.k@example.in',
+            phone: '9820341982',
+            category: 'Wall Decor',
+            itemName: 'Surya Hand-Forged Brass Sunburst Mirror',
+            sizeVariant: 'Large',
+            cityPincode: 'Pune, 411045',
+            paymentPreference: 'Cash on Delivery (COD)',
+            status: 'Pending',
+            createdAt: '06 Dec 2026, 10:05 AM'
+          }
+        ];
+        localStorage.setItem(STORAGE_KEYS.CONVERSIONS, JSON.stringify(seedConversions));
+      }
+
+      if (!localStorage.getItem(STORAGE_KEYS.CONTACTS)) {
+        const seedContacts = [
+          {
+            id: 301,
+            fullName: 'Rituja Bansal',
+            email: 'rituja.bansal@example.in',
+            phone: '9871200451',
+            subject: 'Housewarming / Festive Bulk Gifting',
+            message: 'Looking for 18 gift-wrapped Noor Brass Urlis for a family griha pravesh in Noida next month. Please share custom pricing.',
+            createdAt: '05 Dec 2026, 04:50 PM'
+          }
+        ];
+        localStorage.setItem(STORAGE_KEYS.CONTACTS, JSON.stringify(seedContacts));
+      }
+    }
+
+    function getStored(key) {
+      try {
+        return JSON.parse(localStorage.getItem(key) || '[]');
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function setStored(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (e) {
+        console.error('Storage error', e);
+      }
+    }
+
+    /* -------------------------------------------------------------------------
+       4. UTILITIES (INR Formatter, Escaping, Clipboard, Toasts, Fallback Images)
+       ------------------------------------------------------------------------- */
+    function formatINR(amount) {
+      const num = Math.round(Number(amount) || 0).toString();
+      if (num.length <= 3) return '₹' + num;
+      const last3 = num.slice(-3);
+      const rest = num.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/g, ',');
+      return '₹' + rest + ',' + last3;
+    }
+
+    function esc(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function fallbackImg(label) {
+      return `https://placehold.co/800x600/F3ECE1/1C1917?text=${encodeURIComponent(label || 'KalaAangan')}`;
+    }
+
+    function nowFormatted() {
+      return new Date().toLocaleString('en-IN', {
+        day: '2-digit',
+        month: 'short',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: true
+      });
+    }
+
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toastContainer');
+      if (!container) return;
+      const toast = document.createElement('div');
+      const tone = type === 'error'
+        ? 'bg-red-900 text-white border-red-400'
+        : 'bg-espresso text-ivory border-brass';
+      toast.className = `${tone} border-l-4 px-4 py-3 rounded-lg shadow-elevated text-sm font-medium pointer-events-auto transition-all duration-300`;
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 3600);
+    }
+
+    function copyTextSafe(text) {
+      try {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        temp.setAttribute('readonly', '');
+        temp.style.position = 'fixed';
+        temp.style.left = '-9999px';
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+        showToast(`Copied "${text}" to clipboard!`);
+      } catch (e) {
+        showToast(`Code: ${text}`);
+      }
+    }
+
+    /* -------------------------------------------------------------------------
+       5. APPLICATION ROUTER & VIEW STATE
+       ------------------------------------------------------------------------- */
+    const state = {
+      view: 'home',
+      categoryFilter: 'All',
+      searchQuery: '',
+      activeBlogSlug: BLOG_POSTS[0].slug,
+      preselectItemId: null,
+      countdownInterval: null
+    };
+
+    function navigateTo(view, params = {}) {
+      state.view = view;
+      if (params.category !== undefined) {
+        state.categoryFilter = params.category;
+      } else if (view === 'home') {
+        state.categoryFilter = 'All';
+      }
+      if (params.slug) state.activeBlogSlug = params.slug;
+      if (params.itemId !== undefined) state.preselectItemId = params.itemId;
+      if (view !== 'collections') state.searchQuery = '';
+
+      closeMobileMenu();
+      updateChromeForView(view);
+      renderCurrentView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateChromeForView(view) {
+      const announcement = document.getElementById('announcementBar');
+      const header = document.getElementById('siteHeader');
+      const desktopNav = document.getElementById('desktopNav');
+      const landingActions = document.getElementById('landingHeaderActions');
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const footer = document.getElementById('siteFooter');
+
+      if (view === 'admin') {
+        announcement.classList.add('hidden');
+        header.classList.add('hidden');
+        footer.classList.add('hidden');
+        return;
+      }
+
+      header.classList.remove('hidden');
+      footer.classList.remove('hidden');
+
+      if (view === 'landing') {
+        // Distraction-free minimal navigation for Campaign Landing Page
+        announcement.classList.add('hidden');
+        desktopNav.classList.add('hidden');
+        desktopNav.classList.remove('md:flex');
+        mobileBtn.classList.add('hidden');
+        landingActions.classList.remove('hidden');
+        landingActions.classList.add('flex');
+      } else {
+        announcement.classList.remove('hidden');
+        desktopNav.classList.remove('hidden');
+        desktopNav.classList.add('md:flex');
+        mobileBtn.classList.remove('hidden');
+        landingActions.classList.add('hidden');
+        landingActions.classList.remove('flex');
+      }
+
+      // Active nav state highlighting
+      document.querySelectorAll('.nav-link').forEach((btn) => {
+        const navKey = btn.dataset.nav;
+        const isActive = (navKey === view) || (navKey === 'blog' && view === 'blog-post');
+        btn.classList.toggle('text-brassDark', isActive);
+        btn.classList.toggle('font-semibold', isActive);
+        btn.classList.toggle('border-b-2', isActive);
+        btn.classList.toggle('border-brass', isActive);
+      });
+    }
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileMenuBtn');
+      const ham = document.getElementById('hamburgerIcon');
+      const close = document.getElementById('closeMenuIcon');
+      const isHidden = drawer.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!isHidden));
+      ham.classList.toggle('hidden', !isHidden);
+      close.classList.toggle('hidden', isHidden);
+    }
+
+    function closeMobileMenu() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileMenuBtn');
+      const ham = document.getElementById('hamburgerIcon');
+      const close = document.getElementById('closeMenuIcon');
+      if (drawer && !drawer.classList.contains('hidden')) {
+        drawer.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+        ham.classList.remove('hidden');
+        close.classList.add('hidden');
+      }
+    }
+
+    function scrollToReserveForm() {
+      const el = document.getElementById('reserveFormCard');
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    /* -------------------------------------------------------------------------
+       6. REUSABLE UI FRAGMENTS (Product Card, Lead Form, Filter Tabs)
+       ------------------------------------------------------------------------- */
+    const CATEGORIES = ['All', 'Brass & Idols', 'Ceramic Vases', 'Wall Decor', 'Tabletop Sculptures', 'Lamps & Holders'];
+
+    function renderProductCardHTML(p) {
+      const discount = p.mrp > p.price ? Math.round(((p.mrp - p.price) / p.mrp) * 100) : 0;
+      return `
+        <article class="bg-white rounded-xl border border-borderWarm overflow-hidden flex flex-col group shadow-soft hover:shadow-elevated hover:-translate-y-1 transition-all duration-300">
+          <div class="relative aspect-[4/3] overflow-hidden bg-ivoryWarm">
+            <img
+              src="${esc(p.image)}"
+              alt="${esc(p.name)} — ${esc(p.badge)} handcrafted home decor India"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='${fallbackImg(p.name)}'"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            >
+            <span class="absolute top-3 left-3 bg-espresso/90 text-ivory text-[11px] font-semibold px-2.5 py-1 rounded border-l-2 border-brass backdrop-blur-sm">
+              ${esc(p.badge)}
+            </span>
+            ${discount > 0 ? `
+              <span class="absolute top-3 right-3 bg-brass text-white text-[11px] font-bold px-2 py-1 rounded shadow-sm">
+                ${discount}% OFF
+              </span>` : ''}
+            <button
+              type="button"
+              onclick="openProductModal(${p.id})"
+              class="absolute left-3 right-3 bottom-3 bg-ivory/95 hover:bg-espresso text-espresso hover:text-ivory border border-borderWarm hover:border-espresso text-xs font-semibold py-2.5 px-3 rounded-lg transition-colors shadow-sm cursor-pointer"
+            >
+              Quick View &amp; Dimensions
+            </button>
+          </div>
+
+          <div class="p-4 sm:p-5 flex flex-col flex-grow">
+            <p class="text-[11px] uppercase tracking-wider font-semibold text-brassDark mb-1">
+              ${esc(p.category)} &bull; ${esc(p.origin)}
+            </p>
+            <h3 class="font-display text-lg font-semibold text-espresso leading-snug mb-1.5">
+              ${esc(p.name)}
+            </h3>
+            <p class="text-sm text-muted leading-relaxed mb-4 flex-grow">
+              ${esc(p.shortDesc)}
+            </p>
+            <div class="pt-3.5 border-t border-borderWarm flex items-center justify-between gap-2">
+              <div class="flex items-baseline gap-2">
+                <span class="text-lg font-bold text-espresso">${formatINR(p.price)}</span>
+                <span class="text-xs text-muted line-through">${formatINR(p.mrp)}</span>
+              </div>
+              <button
+                type="button"
+                onclick="reserveProduct(${p.id})"
+                class="bg-brass/15 hover:bg-brass text-brassDark hover:text-white text-xs font-bold px-3.5 py-2 rounded-lg transition-colors cursor-pointer"
+              >
+                Reserve 20% Off
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderFilterTabsHTML(activeCat) {
+      return `
+        <div class="flex flex-wrap justify-center gap-2 sm:gap-2.5" role="tablist" aria-label="Filter artifacts by category">
+          ${CATEGORIES.map((cat) => {
+            const active = activeCat === cat;
+            return `
+              <button
+                type="button"
+                onclick="setCategoryFilter('${esc(cat)}')"
+                class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all cursor-pointer ${
+                  active
+                    ? 'bg-espresso text-ivory border-espresso shadow-sm'
+                    : 'bg-white text-espresso border-borderWarm hover:border-espresso'
+                }"
+              >
+                ${esc(cat)}
+              </button>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    function renderLeadFormSectionHTML(sourcePage) {
+      const formId = 'leadForm_' + sourcePage.replace(/[^a-z0-9]/gi, '_');
+      return `
+        <section class="bg-espresso text-ivory py-16 px-4 sm:px-6 lg:px-8" id="lookbookOffer">
+          <div class="max-w-7xl mx-auto">
+            <div class="bg-espressoSoft border border-brass/35 rounded-2xl p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center shadow-elevated">
+              <div class="lg:col-span-7 space-y-4">
+                <span class="inline-block text-xs font-bold uppercase tracking-[0.16em] text-brass">Complimentary Styling Guide + Welcome Privilege</span>
+                <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl text-ivory leading-tight">
+                  Get Our Free 2026 Indian Home Styling Lookbook + 15% Off Welcome Code
+                </h2>
+                <p class="text-stone-300 text-sm sm:text-base leading-relaxed">
+                  Discover room-by-room placement formulas for living room shelves, Vastu-aligned entryways, and modern Indian coffee tables—plus unlock your instant <strong class="text-white">15% welcome privilege</strong> on handcrafted brass and ceramic pieces.
+                </p>
+                <ul class="space-y-2 text-sm text-stone-300 pt-1">
+                  <li class="flex items-start gap-2.5"><span class="text-brass font-bold">&#10003;</span><span>24-page curated lookbook tailored for Tier-1 &amp; Tier-2 Indian apartments</span></li>
+                  <li class="flex items-start gap-2.5"><span class="text-brass font-bold">&#10003;</span><span>Exact dimension pairing cheat-sheet for consoles, TV units &amp; niches</span></li>
+                  <li class="flex items-start gap-2.5"><span class="text-brass font-bold">&#10003;</span><span>Instant on-screen promo code <strong class="text-brass">KALA15</strong> (valid across all collections)</span></li>
+                </ul>
+              </div>
+
+              <div class="lg:col-span-5 bg-ivory text-espresso rounded-xl p-6 sm:p-7 shadow-soft">
+                <form id="${formId}" onsubmit="handleLeadSubmit(event, '${esc(sourcePage)}')" class="space-y-4">
+                  <div>
+                    <label for="${formId}_name" class="block text-xs font-bold uppercase tracking-wide text-espresso mb-1.5">Full Name *</label>
+                    <input id="${formId}_name" name="fullName" type="text" required minlength="2" placeholder="e.g., Priya Sharma" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                  </div>
+                  <div>
+                    <label for="${formId}_email" class="block text-xs font-bold uppercase tracking-wide text-espresso mb-1.5">Email Address *</label>
+                    <input id="${formId}_email" name="email" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                  </div>
+                  <div>
+                    <label for="${formId}_style" class="block text-xs font-bold uppercase tracking-wide text-espresso mb-1.5">Decor Style Preference *</label>
+                    <select id="${formId}_style" name="stylePreference" required class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                      <option value="">Select your aesthetic...</option>
+                      <option value="Traditional Brass & Heritage">Traditional Brass &amp; Heritage</option>
+                      <option value="Modern Minimalist Ceramic">Modern Minimalist Ceramic</option>
+                      <option value="Both">Both (Warm Artisanal Fusion)</option>
+                    </select>
+                  </div>
+                  <button type="submit" class="w-full bg-brass hover:bg-brassDark text-white font-semibold text-sm py-3 px-4 rounded-lg shadow-sm transition-colors cursor-pointer">
+                    Unlock Lookbook &amp; 15% Off Code
+                  </button>
+                  <p class="text-[11px] text-center text-muted">Zero spam. Your welcome code appears instantly on-screen.</p>
+                  <div class="lead-feedback"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /* -------------------------------------------------------------------------
+       7. VIEW RENDERERS (Home, Collections, About, Blog, Blog Post, Landing, Contact, Admin)
+       ------------------------------------------------------------------------- */
+    function renderCurrentView() {
+      if (state.countdownInterval) {
+        clearInterval(state.countdownInterval);
+        state.countdownInterval = null;
+      }
+
+      const root = document.getElementById('appRoot');
+      switch (state.view) {
+        case 'home':
+          root.innerHTML = renderHomeView();
+          break;
+        case 'collections':
+          root.innerHTML = renderCollectionsView();
+          break;
+        case 'about':
+          root.innerHTML = renderAboutView();
+          break;
+        case 'blog':
+          root.innerHTML = renderBlogView();
+          break;
+        case 'blog-post':
+          root.innerHTML = renderBlogPostView();
+          break;
+        case 'landing':
+          root.innerHTML = renderLandingView();
+          startCountdownTimer();
+          break;
+        case 'contact':
+          root.innerHTML = renderContactView();
+          break;
+        case 'admin':
+          root.innerHTML = renderAdminView();
+          break;
+        default:
+          root.innerHTML = renderHomeView();
+      }
+    }
+
+    /* --- VIEW 1: HOME --- */
+    function renderHomeView() {
+      const filteredProducts = state.categoryFilter === 'All'
+        ? PRODUCTS
+        : PRODUCTS.filter((p) => p.category === state.categoryFilter);
+
+      return `
+        <!-- HERO SECTION -->
+        <section class="bg-gradient-to-br from-ivory via-ivory to-ivoryWarm py-12 sm:py-16 lg:py-20 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-6 space-y-6">
+              <span class="inline-block text-xs font-bold uppercase tracking-[0.16em] text-brassDark">
+                Handcrafted in Moradabad, Khurja &amp; Jaipur
+              </span>
+              <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] text-espresso leading-[1.14]">
+                Artistry for Every Corner of <em class="text-brassDark not-italic sm:italic">Your Indian Home</em>
+              </h1>
+              <p class="text-base sm:text-lg text-muted leading-relaxed max-w-xl">
+                Discover heirloom-grade brass showpieces, kiln-fired ceramic vases, sculptural tabletop accents, and Vastu-friendly wall decor crafted for modern Indian living rooms, entryways, and festive housewarming gifting.
+              </p>
+              <div class="flex flex-wrap gap-3.5 pt-1">
+                <button type="button" onclick="navigateTo('collections')" class="bg-brass hover:bg-brassDark text-white font-semibold px-6 py-3.5 rounded-lg shadow-sm transition-all hover:-translate-y-0.5 cursor-pointer">
+                  Explore Collections
+                </button>
+                <button type="button" onclick="navigateTo('landing')" class="border-2 border-espresso text-espresso hover:bg-espresso hover:text-ivory font-semibold px-6 py-3.5 rounded-lg transition-colors cursor-pointer">
+                  Claim Flat 20% Off First Order
+                </button>
+              </div>
+              <div class="grid grid-cols-3 gap-4 pt-6 border-t border-borderWarm max-w-lg">
+                <div>
+                  <strong class="block font-display text-xl sm:text-2xl text-espresso">120+</strong>
+                  <span class="text-xs text-muted">Master Artisans</span>
+                </div>
+                <div>
+                  <strong class="block font-display text-xl sm:text-2xl text-espresso">₹599–₹7,999</strong>
+                  <span class="text-xs text-muted">Affordable Luxury</span>
+                </div>
+                <div>
+                  <strong class="block font-display text-xl sm:text-2xl text-espresso">4.9 / 5</strong>
+                  <span class="text-xs text-muted">4,200+ Indian Homes</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="relative rounded-2xl overflow-hidden shadow-elevated border border-borderWarm">
+                <img
+                  src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1050&q=80"
+                  alt="Modern Indian living room styled with handcrafted brass decorative items and ceramic vases by KalaAangan"
+                  onerror="this.onerror=null;this.src='${fallbackImg('KalaAangan Living Room Edit')}'"
+                  class="w-full h-[360px] sm:h-[470px] object-cover"
+                >
+                <div class="absolute bottom-4 left-4 right-4 bg-espresso/90 backdrop-blur-md text-ivory p-4 sm:p-5 rounded-xl border-l-4 border-brass">
+                  <span class="block text-[11px] uppercase tracking-[0.14em] text-brass font-bold">Featured Artisan Edit</span>
+                  <strong class="block font-display text-lg sm:text-xl mt-0.5">Moradabad Brass &amp; Khurja Stoneware</strong>
+                  <span class="block text-xs text-stone-300 mt-0.5">5-ply breakage-free insured shipping across 19,000+ Indian pincodes</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TRUST STRIP -->
+        <section class="bg-espresso text-ivory py-7 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="flex items-start gap-3.5">
+              <span class="text-brass text-xl leading-none mt-0.5">&#10022;</span>
+              <div>
+                <strong class="block text-sm font-semibold text-white">100% Transit-Damage Replacement</strong>
+                <p class="text-xs text-stone-400 mt-0.5">Drop-tested honeycomb packaging with instant 48-hour free replacement.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <span class="text-brass text-xl leading-none mt-0.5">&#10022;</span>
+              <div>
+                <strong class="block text-sm font-semibold text-white">Free Pan-India Insured Shipping</strong>
+                <p class="text-xs text-stone-400 mt-0.5">Express delivery to Delhi NCR, Mumbai, Bengaluru, Pune, Hyderabad, Jaipur &amp; beyond.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3.5">
+              <span class="text-brass text-xl leading-none mt-0.5">&#10022;</span>
+              <div>
+                <strong class="block text-sm font-semibold text-white">Cash on Delivery (COD) Available</strong>
+                <p class="text-xs text-stone-400 mt-0.5">Inspect outer tamper-seal at your doorstep and pay via Cash or UPI on delivery.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4 FEATURED CATEGORIES -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">Curated Craft Categories</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso mt-2 mb-3">Handcrafted Showpieces for Living Rooms, Foyers &amp; Shelves</h2>
+              <p class="text-muted text-sm sm:text-base">Click any craft category below to explore pieces proportioned for contemporary Indian spaces.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              ${[
+                { title: 'Handcrafted Brass & Metal Artifacts', sub: 'Urlis, Vastu Idols & Sculptures', tag: 'Moradabad Heritage', cat: 'Brass & Idols', img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80' },
+                { title: 'Ceramic Vases & Planters', sub: 'Matte Stoneware & Glazed Vessels', tag: 'Khurja Kiln-Fired', cat: 'Ceramic Vases', img: 'https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=700&q=80' },
+                { title: 'Statement Wall Decor & Mirrors', sub: 'Sunburst Mirrors & Wood Reliefs', tag: 'Jaipur Artisans', cat: 'Wall Decor', img: 'https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=700&q=80' },
+                { title: 'Sculptural Tabletop Artifacts', sub: 'Sandstone Knots, Arches & Lamps', tag: 'Shelf & Console Accents', cat: 'Tabletop Sculptures', img: 'https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=700&q=80' }
+              ].map((c) => `
+                <button type="button" onclick="navigateTo('collections', { category: '${esc(c.cat)}' })" class="relative rounded-xl overflow-hidden min-h-[300px] flex items-end text-left group shadow-soft cursor-pointer">
+                  <img src="${c.img}" alt="${esc(c.title)}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackImg(c.title)}'" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                  <div class="relative z-10 w-full p-5 bg-gradient-to-t from-espresso/95 via-espresso/55 to-transparent text-ivory">
+                    <span class="block text-[11px] font-bold uppercase tracking-widest text-brass">${esc(c.tag)}</span>
+                    <h3 class="font-display text-xl text-ivory mt-1 mb-1">${esc(c.title)}</h3>
+                    <span class="text-xs text-stone-300 group-hover:text-brass transition-colors">${esc(c.sub)} &rarr;</span>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- INTERACTIVE COLLECTION FILTER SHOWCASE (12 PRODUCTS) -->
+        <section class="bg-ivoryWarm py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">Signature Curations (₹599 – ₹7,499)</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso mt-2 mb-3">Explore Modern Indian Home Decor Showpieces</h2>
+              <p class="text-muted text-sm sm:text-base">Filter by craft category and tap <strong class="text-espresso">Quick View &amp; Dimensions</strong> for Compact to Statement sizing and artisan care instructions.</p>
+            </div>
+
+            <div class="mb-9">${renderFilterTabsHTML(state.categoryFilter)}</div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${filteredProducts.map(renderProductCardHTML).join('')}
+            </div>
+
+            <div class="text-center mt-10">
+              <button type="button" onclick="navigateTo('collections')" class="border-2 border-espresso text-espresso hover:bg-espresso hover:text-ivory font-semibold px-7 py-3 rounded-lg transition-colors cursor-pointer">
+                Open Full Catalog with Search
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ARTISAN CRAFT STORY BAND -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-5">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">Direct from India’s Living Craft Clusters</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso">Why Discerning Homeowners Choose KalaAangan</h2>
+              <p class="text-muted leading-relaxed">
+                Mass-produced factory decor fades in a single season. Every KalaAangan piece is shaped slowly by hand across three historic Indian craft hubs—delivering boutique-grade weight, tactile finish, and authentic provenance without luxury markups.
+              </p>
+              <div class="space-y-3.5 pt-2">
+                <div class="bg-white border border-borderWarm border-l-4 border-l-brass rounded-lg p-4 shadow-soft">
+                  <h4 class="font-display text-lg text-espresso">01. Moradabad Brasswork</h4>
+                  <p class="text-sm text-muted mt-0.5">Sand-cast and hand-hammered solid brass urlis, Vastu idols, and filigree jali lanterns with genuine heirloom heft.</p>
+                </div>
+                <div class="bg-white border border-borderWarm border-l-4 border-l-brass rounded-lg p-4 shadow-soft">
+                  <h4 class="font-display text-lg text-espresso">02. Khurja Stoneware Ceramics</h4>
+                  <p class="text-sm text-muted mt-0.5">High-fired 1200°C wheel-thrown vases and planters with waterproof interior glazes and serene matte exteriors.</p>
+                </div>
+                <div class="bg-white border border-borderWarm border-l-4 border-l-brass rounded-lg p-4 shadow-soft">
+                  <h4 class="font-display text-lg text-espresso">03. Jaipur Hand-Carving &amp; Metalwork</h4>
+                  <p class="text-sm text-muted mt-0.5">Forged brass sunburst mirrors, honed sandstone tabletop knots, and chiseled mango wood wall panels.</p>
+                </div>
+              </div>
+              <div class="pt-2">
+                <button type="button" onclick="navigateTo('about')" class="bg-brass hover:bg-brassDark text-white font-semibold px-6 py-3 rounded-lg transition-colors cursor-pointer">
+                  Read Our Artisan Story
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <img
+                src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=850&q=80"
+                alt="Indian pottery artisan crafting Khurja ceramic vases"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='${fallbackImg('Indian Artisan Pottery')}'"
+                class="w-full h-[380px] sm:h-[480px] object-cover rounded-2xl shadow-elevated border border-borderWarm"
+              >
+            </div>
+          </div>
+        </section>
+
+        <!-- CUSTOMER TESTIMONIALS -->
+        <section class="bg-ivoryWarm py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">Loved Across Indian Homes</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso mt-2">Stories From Our Community</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${[
+                { quote: '“Ordered the Dhyana Brass Buddha and Noor Urli for our new Gurgaon apartment’s entryway. The weight and antique patina feel straight out of an architectural magazine—and the honeycomb packaging arrived completely intact.”', name: 'Meera & Siddharth Kapoor', city: 'Gurugram, Delhi NCR' },
+                { quote: '“Finding housewarming gift ideas under ₹2,000 in India that actually look premium is tough. The Kashi Fluted Ceramic Vase and Aarav Sandstone Knot became the centerpiece of my sister’s Indiranagar living room.”', name: 'Neha Deshmukh', city: 'Bengaluru, Karnataka' },
+                { quote: '“The Surya Brass Sunburst Mirror transformed our Bandra dining wall. Loved checking exact dimension specs before ordering and paying conveniently via UPI right at the doorstep.”', name: 'Rohan Malhotra', city: 'Mumbai, Maharashtra' }
+              ].map((t) => `
+                <blockquote class="bg-white border border-borderWarm rounded-xl p-6 shadow-soft flex flex-col justify-between">
+                  <div>
+                    <div class="text-brass tracking-widest text-sm mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="text-sm text-espressoSoft leading-relaxed mb-5">${t.quote}</p>
+                  </div>
+                  <footer class="pt-3 border-t border-borderWarm">
+                    <strong class="block text-sm text-espresso">${t.name}</strong>
+                    <span class="text-xs text-muted">${t.city}</span>
+                  </footer>
+                </blockquote>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- STYLING JOURNAL PREVIEW -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">The KalaAangan Styling Journal</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso mt-2">Guides for Thoughtful Indian Interiors</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+              ${BLOG_POSTS.map((post) => `
+                <article class="bg-white border border-borderWarm rounded-xl overflow-hidden shadow-soft flex flex-col group">
+                  <button type="button" onclick="navigateTo('blog-post', { slug: '${post.slug}' })" class="aspect-[16/9] overflow-hidden bg-ivoryWarm cursor-pointer">
+                    <img src="${post.cover}" alt="${esc(post.title)}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackImg(post.category)}'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                  </button>
+                  <div class="p-6 flex flex-col flex-grow">
+                    <p class="text-xs font-semibold uppercase tracking-wider text-brassDark mb-2">${esc(post.category)} &bull; ${esc(post.readTime)}</p>
+                    <h3 class="font-display text-xl sm:text-2xl text-espresso mb-2.5 leading-snug">
+                      <button type="button" onclick="navigateTo('blog-post', { slug: '${post.slug}' })" class="text-left hover:text-brassDark transition-colors cursor-pointer">${esc(post.title)}</button>
+                    </h3>
+                    <p class="text-sm text-muted leading-relaxed mb-4 flex-grow">${esc(post.excerpt)}</p>
+                    <button type="button" onclick="navigateTo('blog-post', { slug: '${post.slug}' })" class="text-sm font-semibold text-brassDark hover:underline text-left cursor-pointer">
+                      Read Full Guide &rarr;
+                    </button>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- EMBEDDED LEAD GENERATION FORM -->
+        ${renderLeadFormSectionHTML('homepage')}
+      `;
+    }
+
+    /* --- VIEW 2: COLLECTIONS --- */
+    function renderCollectionsView() {
+      const q = state.searchQuery.trim().toLowerCase();
+      const filtered = PRODUCTS.filter((p) => {
+        const matchCat = state.categoryFilter === 'All' || p.category === state.categoryFilter;
+        const matchQuery = !q || `${p.name} ${p.category} ${p.badge} ${p.origin} ${p.material} ${p.shortDesc}`.toLowerCase().includes(q);
+        return matchCat && matchQuery;
+      });
+
+      return `
+        <section class="bg-espresso text-ivory py-14 px-4 sm:px-6 lg:px-8 text-center">
+          <div class="max-w-3xl mx-auto">
+            <span class="text-xs font-bold uppercase tracking-[0.16em] text-brass">Curated Artisanal Catalog</span>
+            <h1 class="font-display text-3xl sm:text-5xl text-ivory mt-2 mb-3">Handcrafted Home Decor Collections</h1>
+            <p class="text-stone-300 text-sm sm:text-base">
+              Verified craft origin, multi-size dimension specs (Compact to Statement Piece), and artisan care guides on every piece. Free Pan-India Insured Shipping &amp; COD.
+            </p>
+          </div>
+        </section>
+
+        <section class="py-12 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto">
+            <!-- Toolbar: Category Tabs + Live Search -->
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+              <div>${renderFilterTabsHTML(state.categoryFilter)}</div>
+              <div class="relative w-full lg:w-72">
+                <input
+                  type="search"
+                  id="collectionsSearchInput"
+                  value="${esc(state.searchQuery)}"
+                  oninput="handleSearchInput(this.value)"
+                  placeholder="Search brass, ceramic, urli, mirror..."
+                  aria-label="Search artifacts"
+                  class="w-full pl-4 pr-10 py-2.5 rounded-full border border-borderWarm bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25"
+                >
+                <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-muted text-sm pointer-events-none">&#128269;</span>
+              </div>
+            </div>
+
+            <p id="collectionsCount" class="text-sm text-muted mb-6">
+              Showing <strong class="text-espresso">${filtered.length}</strong> handcrafted artifact${filtered.length === 1 ? '' : 's'}
+              ${state.categoryFilter !== 'All' ? `in <strong class="text-brassDark">${esc(state.categoryFilter)}</strong>` : ''}
+            </p>
+
+            <div id="collectionsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${filtered.length > 0
+                ? filtered.map(renderProductCardHTML).join('')
+                : `<div class="col-span-full bg-white border border-borderWarm rounded-xl p-10 text-center">
+                    <p class="font-display text-xl text-espresso mb-2">No artifacts match "${esc(state.searchQuery)}"</p>
+                    <p class="text-sm text-muted mb-4">Try clearing your search or switching back to All collections.</p>
+                    <button type="button" onclick="resetCatalogFilters()" class="bg-brass text-white text-sm font-semibold px-5 py-2.5 rounded-lg cursor-pointer">Reset Filters</button>
+                  </div>`
+              }
+            </div>
+
+            <!-- Inline Promo Banner -->
+            <div class="mt-14 bg-espresso text-ivory rounded-2xl p-7 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 border border-brass/30">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-[0.16em] text-brass">New Homeowner &amp; Festive Privilege</span>
+                <h3 class="font-display text-2xl sm:text-3xl text-ivory mt-1 mb-1.5">Styling Multiple Corners or Housewarming Gifts Under ₹2,000?</h3>
+                <p class="text-sm text-stone-300">Reserve your artifacts on our launch campaign page to lock in Flat 20% Off + Free Insured Delivery.</p>
+              </div>
+              <button type="button" onclick="navigateTo('landing')" class="bg-brass hover:bg-brassDark text-white font-semibold px-6 py-3.5 rounded-lg whitespace-nowrap transition-colors cursor-pointer">
+                Claim 20% Off Offer
+              </button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /* --- VIEW 3: ABOUT / OUR CRAFT --- */
+    function renderAboutView() {
+      return `
+        <section class="bg-espresso text-ivory py-14 px-4 sm:px-6 lg:px-8 text-center">
+          <div class="max-w-3xl mx-auto">
+            <span class="text-xs font-bold uppercase tracking-[0.16em] text-brass">The KalaAangan Story</span>
+            <h1 class="font-display text-3xl sm:text-5xl text-ivory mt-2 mb-3">Artistry for Every Corner of Home</h1>
+            <p class="text-stone-300 text-sm sm:text-base">
+              Born from a love for tactile Indian heritage and calm contemporary spaces, KalaAangan bridges urban Indian homes directly with generational workshops in Moradabad, Khurja, and Jaipur.
+            </p>
+          </div>
+        </section>
+
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 space-y-4">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">Warm Artisanal Minimalism</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso">Where Heritage Craft Meets Modern Restraint</h2>
+              <p class="text-muted leading-relaxed">
+                Homeowners in India often face a frustrating choice: mass-produced imported trinkets that lack soul, or overly ornate traditional showpieces that overwhelm contemporary apartments. KalaAangan bridges that exact gap—delivering <strong class="text-espresso">affordable luxury home decor in India</strong> designed specifically for modern living rooms, entryways, and floating shelves.
+              </p>
+              <p class="text-muted leading-relaxed">
+                Working directly with 120+ artisan families, we refine timeless Indian forms—the ceremonial hammered brass urli, the hand-pierced jali lantern, and ribbed stoneware vessels—into serene, Vastu-aligned silhouettes built to become heirlooms.
+              </p>
+              <ul class="space-y-2.5 pt-2 text-sm text-muted">
+                <li class="flex items-start gap-2.5"><span class="text-brassDark font-bold">&#10003;</span><span><strong class="text-espresso">Fair Direct-to-Artisan Pay:</strong> Eliminating multi-layer wholesale markups puts more value in artisan hands.</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-brassDark font-bold">&#10003;</span><span><strong class="text-espresso">Transparent Sizing &amp; Weight:</strong> Verified dimensions across Compact, Standard, Large &amp; Statement Piece tiers.</span></li>
+                <li class="flex items-start gap-2.5"><span class="text-brassDark font-bold">&#10003;</span><span><strong class="text-espresso">Breakage-Free Guarantee:</strong> 5-ply double-wall boxes with honeycomb cushioning and 100% transit replacement.</span></li>
+              </ul>
+            </div>
+            <div class="lg:col-span-6">
+              <img
+                src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=950&q=80"
+                alt="Warm minimalist Indian interior crafted with KalaAangan decor"
+                onerror="this.onerror=null;this.src='${fallbackImg('KalaAangan Craftsmanship')}'"
+                class="w-full h-[360px] sm:h-[440px] object-cover rounded-2xl shadow-elevated border border-borderWarm"
+              >
+            </div>
+          </div>
+        </section>
+
+        <section class="bg-ivoryWarm py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">Three Living Craft Clusters</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso mt-2">Crafted Across India’s Finest Artisan Hubs</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <article class="bg-white border border-borderWarm rounded-xl p-7 shadow-soft">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-brassDark">Uttar Pradesh</span>
+                <h3 class="font-display text-2xl text-espresso mt-1 mb-3">Moradabad Brasswork</h3>
+                <p class="text-sm text-muted leading-relaxed">Known globally as <em>Peetal Nagri</em>, our partner foundries in Moradabad sand-cast and hand-hammer solid brass Vastu idols, floating-flower urlis, and filigree lanterns using heavy-gauge alloys that patina richly over decades.</p>
+              </article>
+              <article class="bg-white border border-borderWarm rounded-xl p-7 shadow-soft">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-brassDark">Uttar Pradesh</span>
+                <h3 class="font-display text-2xl text-espresso mt-1 mb-3">Khurja Kiln-Fired Ceramics</h3>
+                <p class="text-sm text-muted leading-relaxed">Backed by over 600 years of ceramic mastery, Khurja’s potters wheel-throw our matte fluted vases and dual-tone stoneware planters, firing each piece past 1200°C for crisp waterproof durability in humid Indian climates.</p>
+              </article>
+              <article class="bg-white border border-borderWarm rounded-xl p-7 shadow-soft">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-brassDark">Rajasthan</span>
+                <h3 class="font-display text-2xl text-espresso mt-1 mb-3">Jaipur Carving &amp; Metalwork</h3>
+                <p class="text-sm text-muted leading-relaxed">From hand-soldered brass sunburst mirrors to honed sandstone knots and chiseled mango-wood reliefs, Jaipur’s master artisans lend quiet architectural drama to neutral living room walls and coffee tables.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto bg-espresso text-ivory rounded-2xl p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brass">Bring Authentic Craft Home</span>
+              <h2 class="font-display text-2xl sm:text-4xl text-ivory mt-1 mb-2">Ready to Style Your Space With KalaAangan?</h2>
+              <p class="text-stone-300 text-sm sm:text-base">Browse our handcrafted collections or claim Flat 20% Off your first curated artifact order today.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <button type="button" onclick="navigateTo('collections')" class="border border-ivory/60 text-ivory hover:bg-ivory hover:text-espresso font-semibold px-6 py-3 rounded-lg transition-colors cursor-pointer">Browse Collections</button>
+              <button type="button" onclick="navigateTo('landing')" class="bg-brass hover:bg-brassDark text-white font-semibold px-6 py-3 rounded-lg transition-colors cursor-pointer">Claim 20% Off Offer</button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /* --- VIEW 4: BLOG HUB --- */
+    function renderBlogView() {
+      return `
+        <section class="bg-espresso text-ivory py-14 px-4 sm:px-6 lg:px-8 text-center">
+          <div class="max-w-3xl mx-auto">
+            <span class="text-xs font-bold uppercase tracking-[0.16em] text-brass">The KalaAangan Journal</span>
+            <h1 class="font-display text-3xl sm:text-5xl text-ivory mt-2 mb-3">Indian Home Styling, Craft &amp; Care Guides</h1>
+            <p class="text-stone-300 text-sm sm:text-base">Practical interior design playbooks, 2026 Indian decor trends, Vastu placement tips, and artisan brass &amp; ceramic care advice.</p>
+          </div>
+        </section>
+
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            ${BLOG_POSTS.map((post) => `
+              <article class="bg-white border border-borderWarm rounded-2xl overflow-hidden shadow-soft flex flex-col group">
+                <button type="button" onclick="navigateTo('blog-post', { slug: '${post.slug}' })" class="aspect-[16/10] overflow-hidden bg-ivoryWarm cursor-pointer">
+                  <img src="${post.cover}" alt="${esc(post.title)}" onerror="this.onerror=null;this.src='${fallbackImg(post.category)}'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </button>
+                <div class="p-6 sm:p-8 flex flex-col flex-grow">
+                  <p class="text-xs font-semibold uppercase tracking-wider text-brassDark mb-2">${esc(post.category)} &bull; ${esc(post.readTime)} &bull; ${esc(post.date)}</p>
+                  <h2 class="font-display text-2xl text-espresso mb-3 leading-snug">
+                    <button type="button" onclick="navigateTo('blog-post', { slug: '${post.slug}' })" class="text-left hover:text-brassDark transition-colors cursor-pointer">${esc(post.title)}</button>
+                  </h2>
+                  <p class="text-sm text-muted leading-relaxed mb-6 flex-grow">${esc(post.excerpt)}</p>
+                  <div class="pt-4 border-t border-borderWarm flex items-center justify-between gap-2 text-sm">
+                    <span class="text-xs text-muted">By ${esc(post.author)}</span>
+                    <button type="button" onclick="navigateTo('blog-post', { slug: '${post.slug}' })" class="font-semibold text-brassDark hover:underline cursor-pointer">Read Article &rarr;</button>
+                  </div>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        </section>
+
+        ${renderLeadFormSectionHTML('blog-listing')}
+      `;
+    }
+
+    /* --- VIEW 4B: SINGLE FULL BLOG ARTICLE --- */
+    function renderBlogPostView() {
+      const post = BLOG_POSTS.find((b) => b.slug === state.activeBlogSlug) || BLOG_POSTS[0];
+      const otherPost = BLOG_POSTS.find((b) => b.slug !== post.slug);
+
+      return `
+        <article class="py-12 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mx-auto">
+            <!-- Breadcrumbs -->
+            <nav class="text-xs sm:text-sm text-muted mb-5 flex flex-wrap items-center gap-2" aria-label="Breadcrumb">
+              <button type="button" onclick="navigateTo('home')" class="hover:text-brassDark cursor-pointer">Home</button>
+              <span>/</span>
+              <button type="button" onclick="navigateTo('blog')" class="hover:text-brassDark cursor-pointer">Styling Journal</button>
+              <span>/</span>
+              <span class="text-brassDark font-medium">${esc(post.category)}</span>
+            </nav>
+
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-[2.65rem] text-espresso leading-tight mb-4">${esc(post.title)}</h1>
+
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-muted pb-6 mb-7 border-b border-borderWarm">
+              <span>By <strong class="text-espresso">${esc(post.author)}</strong></span>
+              <span>&bull;</span>
+              <span>${esc(post.date)}</span>
+              <span>&bull;</span>
+              <span>${esc(post.readTime)}</span>
+            </div>
+
+            <figure class="rounded-2xl overflow-hidden mb-9 border border-borderWarm shadow-soft">
+              <img src="${post.cover}" alt="${esc(post.title)}" onerror="this.onerror=null;this.src='${fallbackImg(post.title)}'" class="w-full max-h-[430px] object-cover">
+            </figure>
+
+            <!-- Rich 650+ Word Article Content -->
+            <div class="text-base text-espressoSoft">
+              ${post.html}
+            </div>
+
+            <!-- In-Article Conversion CTA Box -->
+            <div class="mt-10 bg-ivoryWarm border border-borderWarm border-l-4 border-l-brass rounded-xl p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-brassDark">Shop the Look</span>
+                <h3 class="font-display text-2xl text-espresso mt-1 mb-1">Bring Authentic Craftsmanship Into Your Home</h3>
+                <p class="text-sm text-muted">Explore Moradabad brass idols, Khurja ceramic vases, and Jaipur accent mirrors—or save Flat 20% on your first order.</p>
+              </div>
+              <div class="flex flex-wrap gap-2.5 shrink-0">
+                <button type="button" onclick="navigateTo('collections')" class="border border-espresso text-espresso hover:bg-espresso hover:text-ivory text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-lg transition-colors cursor-pointer">Browse Collections</button>
+                <button type="button" onclick="navigateTo('landing')" class="bg-brass hover:bg-brassDark text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-lg transition-colors cursor-pointer">Claim 20% Off</button>
+              </div>
+            </div>
+
+            ${otherPost ? `
+              <div class="mt-10 pt-8 border-t border-borderWarm">
+                <h3 class="font-display text-xl text-espresso mb-4">Continue Reading</h3>
+                <button type="button" onclick="navigateTo('blog-post', { slug: '${otherPost.slug}' })" class="w-full text-left bg-white hover:bg-ivoryWarm border border-borderWarm rounded-xl p-5 transition-colors shadow-soft cursor-pointer">
+                  <span class="block text-xs font-semibold uppercase tracking-wider text-brassDark mb-1">${esc(otherPost.category)} &bull; ${esc(otherPost.readTime)}</span>
+                  <strong class="font-display text-lg sm:text-xl text-espresso">${esc(otherPost.title)} &rarr;</strong>
+                </button>
+              </div>
+            ` : ''}
+          </div>
+        </article>
+
+        ${renderLeadFormSectionHTML('blog-' + post.slug)}
+      `;
+    }
+
+    /* --- VIEW 5: DEDICATED 20% OFF CAMPAIGN LANDING PAGE --- */
+    function renderLandingView() {
+      const preItem = state.preselectItemId
+        ? PRODUCTS.find((p) => p.id === state.preselectItemId)
+        : null;
+
+      return `
+        <!-- DISTRACTION-FREE CAMPAIGN HERO + EMBEDDED CONVERSION FORM -->
+        <section class="bg-gradient-to-br from-espresso via-espresso to-[#2C241E] text-ivory py-12 sm:py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+            <!-- Left Value Proposition + Countdown Timer -->
+            <div class="lg:col-span-6 space-y-6">
+              <span class="inline-block bg-brass text-white text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+                Limited-Time Launch Privilege
+              </span>
+              <h1 class="font-display text-3xl sm:text-5xl text-ivory leading-[1.16]">
+                New Curated Collection Offer: <em class="text-brass">Flat 20% Off</em> Your First KalaAangan Order + Free Insured Shipping
+              </h1>
+              <p class="text-stone-300 text-base sm:text-lg leading-relaxed">
+                Elevate your living room, entryway, or shelf with heirloom Moradabad brass showpieces and Khurja ceramic vases. Reserve your handcrafted artifact now and pay only upon doorstep delivery via <strong class="text-white">Cash on Delivery (COD)</strong> or <strong class="text-white">UPI</strong>.
+              </p>
+
+              <!-- Live Running Countdown Timer -->
+              <div class="inline-block bg-white/5 border border-brass/45 rounded-xl p-5">
+                <span class="block text-xs font-bold uppercase tracking-[0.14em] text-brass mb-2.5">Launch Privilege Ends In:</span>
+                <div class="flex items-center gap-3">
+                  <div class="bg-espresso min-w-[64px] py-2.5 px-3 rounded-lg text-center border border-white/10">
+                    <strong id="cdHours" class="block text-2xl sm:text-3xl font-bold text-ivory leading-none">06</strong>
+                    <span class="text-[10px] uppercase tracking-wider text-stone-400">Hours</span>
+                  </div>
+                  <span class="text-2xl font-bold text-brass">:</span>
+                  <div class="bg-espresso min-w-[64px] py-2.5 px-3 rounded-lg text-center border border-white/10">
+                    <strong id="cdMins" class="block text-2xl sm:text-3xl font-bold text-ivory leading-none">42</strong>
+                    <span class="text-[10px] uppercase tracking-wider text-stone-400">Mins</span>
+                  </div>
+                  <span class="text-2xl font-bold text-brass">:</span>
+                  <div class="bg-espresso min-w-[64px] py-2.5 px-3 rounded-lg text-center border border-white/10">
+                    <strong id="cdSecs" class="block text-2xl sm:text-3xl font-bold text-ivory leading-none">19</strong>
+                    <span class="text-[10px] uppercase tracking-wider text-stone-400">Secs</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-2 text-sm text-stone-300 pt-1">
+                <p class="flex items-center gap-2"><span class="text-brass font-bold">&#10003;</span> 100% Breakage-Free Transit-Damage Replacement</p>
+                <p class="flex items-center gap-2"><span class="text-brass font-bold">&#10003;</span> Free Pan-India Insured Shipping (19,000+ Pincodes)</p>
+                <p class="flex items-center gap-2"><span class="text-brass font-bold">&#10003;</span> Zero Advance Payment Required — COD &amp; UPI Accepted</p>
+              </div>
+            </div>
+
+            <!-- Right Embedded Conversion Form -->
+            <div id="reserveFormCard" class="lg:col-span-6 bg-ivory text-espresso rounded-2xl p-6 sm:p-8 shadow-elevated border-t-4 border-brass">
+              <div class="mb-5">
+                <span class="text-xs font-bold uppercase tracking-[0.14em] text-brassDark">Priority Dispatch Reservation</span>
+                <h2 class="font-display text-2xl sm:text-3xl text-espresso mt-1">Claim 20% Off &amp; Reserve Your Artifact</h2>
+                <p class="text-xs sm:text-sm text-muted mt-1">Lock in your 20% discount and receive an instant Reference ID (<code class="text-brassDark font-semibold">KA-2026-XXXX</code>).</p>
+              </div>
+
+              <form id="conversionForm" onsubmit="handleConversionSubmit(event)" class="space-y-4">
+                <div>
+                  <label for="conv_name" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Full Name *</label>
+                  <input id="conv_name" name="fullName" type="text" required minlength="2" placeholder="e.g., Aditya Kulkarni" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label for="conv_email" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Email Address *</label>
+                    <input id="conv_email" name="email" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                  </div>
+                  <div>
+                    <label for="conv_phone" class="block text-xs font-bold uppercase tracking-wide mb-1.5">10-Digit Indian Mobile *</label>
+                    <input id="conv_phone" name="phone" type="tel" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="98XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label for="conv_category" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Artifact Category *</label>
+                    <select id="conv_category" name="category" required onchange="syncLandingItemsByCategory(this.value)" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                      <option value="">Choose category...</option>
+                      ${CATEGORIES.filter((c) => c !== 'All').map((cat) => `
+                        <option value="${esc(cat)}" ${preItem && preItem.category === cat ? 'selected' : ''}>${esc(cat)}</option>
+                      `).join('')}
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="conv_item" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Select Artifact *</label>
+                    <select id="conv_item" name="itemName" required onchange="syncLandingCategoryFromItem(this)" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                      <option value="">Select piece...</option>
+                      ${PRODUCTS.map((p) => {
+                        const offerPrice = Math.round(p.price * 0.8);
+                        const isHidden = preItem && p.category !== preItem.category;
+                        return `
+                          <option value="${esc(p.name)}" data-category="${esc(p.category)}" ${preItem && preItem.id === p.id ? 'selected' : ''} ${isHidden ? 'hidden disabled' : ''}>
+                            ${esc(p.name)} — ${formatINR(offerPrice)} (20% Off)
+                          </option>
+                        `;
+                      }).join('')}
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label for="conv_size" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Size / Variant *</label>
+                    <select id="conv_size" name="sizeVariant" required class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                      <option value="Compact">Compact (Shelf / Desk)</option>
+                      <option value="Standard" selected>Standard (Most Popular)</option>
+                      <option value="Large">Large (Console / Coffee Table)</option>
+                      <option value="Statement Piece">Statement Piece (Foyer / Focal)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="conv_city" class="block text-xs font-bold uppercase tracking-wide mb-1.5">City &amp; Pincode *</label>
+                    <input id="conv_city" name="cityPincode" type="text" required minlength="3" placeholder="e.g., Pune 411001" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-white text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                  </div>
+                </div>
+
+                <div>
+                  <span class="block text-xs font-bold uppercase tracking-wide mb-1.5">Payment Preference *</span>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <label class="flex items-center gap-2.5 bg-white border border-stone-300 rounded-lg px-3.5 py-2.5 text-sm font-medium cursor-pointer hover:border-brass">
+                      <input type="radio" name="paymentPreference" value="Cash on Delivery (COD)" checked class="accent-brass">
+                      <span>Cash on Delivery (COD)</span>
+                    </label>
+                    <label class="flex items-center gap-2.5 bg-white border border-stone-300 rounded-lg px-3.5 py-2.5 text-sm font-medium cursor-pointer hover:border-brass">
+                      <input type="radio" name="paymentPreference" value="UPI on Delivery" class="accent-brass">
+                      <span>UPI on Delivery</span>
+                    </label>
+                  </div>
+                </div>
+
+                <button type="submit" class="w-full bg-brass hover:bg-brassDark text-white font-semibold text-base py-3.5 px-5 rounded-lg shadow-sm transition-all hover:-translate-y-0.5 cursor-pointer">
+                  Claim 20% Off &amp; Reserve Your Artifact
+                </button>
+                <p class="text-[11px] text-center text-muted">Zero hidden charges &bull; 7-day easy returns &bull; Free insured shipping included</p>
+                <div id="conversionFeedback"></div>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3 KEY BENEFIT BLOCKS -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">The KalaAangan Standard</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso mt-2">Why 4,200+ Indian Homeowners Trust Our Artifacts</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <article class="bg-white border border-borderWarm rounded-xl p-7 shadow-soft">
+                <span class="font-display text-3xl text-brass block mb-2">01</span>
+                <h3 class="font-display text-xl text-espresso mb-2">Authentic Artisan Craftsmanship</h3>
+                <p class="text-sm text-muted leading-relaxed">No hollow resin lookalikes. Every piece is individually cast in solid Moradabad brass, wheel-thrown and high-fired in Khurja stoneware kilns, or hand-carved in Jaipur workshops.</p>
+              </article>
+              <article class="bg-white border border-borderWarm rounded-xl p-7 shadow-soft">
+                <span class="font-display text-3xl text-brass block mb-2">02</span>
+                <h3 class="font-display text-xl text-espresso mb-2">Multi-Layer Damage-Proof Packaging</h3>
+                <p class="text-sm text-muted leading-relaxed">We engineer 5-ply corrugated boxes lined with honeycomb wrap and foam corner guards. In the rare event of transit damage, we dispatch a free replacement within 48 hours.</p>
+              </article>
+              <article class="bg-white border border-borderWarm rounded-xl p-7 shadow-soft">
+                <span class="font-display text-3xl text-brass block mb-2">03</span>
+                <h3 class="font-display text-xl text-espresso mb-2">Curated for Modern Indian Homes</h3>
+                <p class="text-sm text-muted leading-relaxed">Thoughtfully proportioned for urban Indian consoles, floating shelves, and Vastu-friendly entryways—blending warm heirloom patina with clean contemporary minimalism.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- CUSTOMER REVIEWS (HYDERABAD, PUNE, JAIPUR) -->
+        <section class="bg-ivoryWarm py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">Verified Buyer Reviews</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso mt-2">Rated 4.9/5 Across Tier-1 &amp; Tier-2 Cities</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${[
+                { quote: '“Reserved the Noor Hammered Brass Urli with the 20% launch offer. Arrived in Hyderabad in 4 days, packed like fine crystal. Paid via UPI right at my doorstep.”', name: 'Kavita Reddy', city: 'Jubilee Hills, Hyderabad' },
+                { quote: '“Ordered the Zoya Table Lamp and Kashi Ceramic Vase for our new home in Baner. Honestly rivals boutique decor stores charging triple the price.”', name: 'Pranav Joshi', city: 'Pune, Maharashtra' },
+                { quote: '“Gifted the Diyaa Brass Jali Lantern for my brother’s housewarming in Jaipur. The warm evening shadow patterns across the wall are breathtaking.”', name: 'Shruti Agarwal', city: 'Jaipur, Rajasthan' }
+              ].map((r) => `
+                <blockquote class="bg-white border border-borderWarm rounded-xl p-6 shadow-soft flex flex-col justify-between">
+                  <div>
+                    <div class="text-brass tracking-widest text-sm mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="text-sm text-espressoSoft leading-relaxed mb-5">${r.quote}</p>
+                  </div>
+                  <footer class="pt-3 border-t border-borderWarm">
+                    <strong class="block text-sm text-espresso">${r.name}</strong>
+                    <span class="text-xs text-muted">${r.city}</span>
+                  </footer>
+                </blockquote>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- INTERACTIVE FAQ ACCORDION -->
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-10">
+              <span class="text-xs font-bold uppercase tracking-[0.16em] text-brassDark">Questions Answered</span>
+              <h2 class="font-display text-3xl sm:text-4xl text-espresso mt-2">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="space-y-3">
+              ${[
+                {
+                  q: 'How does the Flat 20% Off & Artifact Reservation work?',
+                  a: 'Select your artifact, size variant, and city/pincode in the form above. You immediately receive a unique Reference ID (e.g., KA-2026-4821) locking in your 20% discount and Free Insured Shipping. Our concierge confirms sizing & dispatch via phone, and you pay at your doorstep via COD or UPI.'
+                },
+                {
+                  q: 'What if a ceramic vase or mirror gets damaged during shipping?',
+                  a: 'Every KalaAangan shipment carries our 100% Transit-Damage Replacement Guarantee. Simply share an unboxing photo within 48 hours of delivery and we ship a brand-new replacement at zero extra cost.'
+                },
+                {
+                  q: 'How long does delivery take across India?',
+                  a: 'Orders to Delhi NCR, Mumbai, Bengaluru, Pune, Hyderabad, Jaipur, Ahmedabad, and Chandigarh typically arrive within 3–5 business days. Rest-of-India pincodes take 5–7 business days with live tracking.'
+                },
+                {
+                  q: 'Are your brass idols and showpieces solid brass or plated?',
+                  a: 'All artifacts under our Brass & Idols and Brass Lamps categories are crafted from 100% genuine sand-cast or hand-hammered Moradabad solid brass—never lightweight painted resin.'
+                }
+              ].map((faq, idx) => `
+                <div class="bg-white border border-borderWarm rounded-xl overflow-hidden shadow-soft">
+                  <button type="button" onclick="toggleFaq(${idx})" id="faqBtn_${idx}" aria-expanded="${idx === 0 ? 'true' : 'false'}" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-espresso hover:bg-ivoryWarm/60 transition-colors cursor-pointer">
+                    <span>${esc(faq.q)}</span>
+                    <span id="faqIcon_${idx}" class="text-xl text-brassDark font-normal transition-transform ${idx === 0 ? 'rotate-45' : ''}">+</span>
+                  </button>
+                  <div id="faqAns_${idx}" class="px-5 pb-4 text-sm text-muted leading-relaxed ${idx === 0 ? '' : 'hidden'}">
+                    ${esc(faq.a)}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="text-center mt-10 space-y-3">
+              <button type="button" onclick="scrollToReserveForm()" class="bg-brass hover:bg-brassDark text-white font-semibold px-7 py-3.5 rounded-lg shadow-sm transition-colors cursor-pointer">
+                Reserve Your Artifact Now (20% Off)
+              </button>
+              <div>
+                <button type="button" onclick="navigateTo('home')" class="text-sm text-muted hover:text-espresso underline underline-offset-4 cursor-pointer">
+                  &larr; Return to KalaAangan Main Store
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /* --- VIEW 6: CONTACT PAGE --- */
+    function renderContactView() {
+      return `
+        <section class="bg-espresso text-ivory py-14 px-4 sm:px-6 lg:px-8 text-center">
+          <div class="max-w-3xl mx-auto">
+            <span class="text-xs font-bold uppercase tracking-[0.16em] text-brass">Concierge &amp; Gifting Desk</span>
+            <h1 class="font-display text-3xl sm:text-5xl text-ivory mt-2 mb-3">Get in Touch With KalaAangan</h1>
+            <p class="text-stone-300 text-sm sm:text-base">Need dimension advice for your living room console, order tracking, or custom housewarming gift hampers? Our Delhi NCR studio replies within 24 hours.</p>
+          </div>
+        </section>
+
+        <section class="py-16 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-5 space-y-6">
+              <div>
+                <h2 class="font-display text-3xl text-espresso mb-2">Studio &amp; Customer Care</h2>
+                <p class="text-sm text-muted leading-relaxed">Insured pan-India dispatch across Delhi NCR, Mumbai, Bengaluru, Pune, Hyderabad, Jaipur, Ahmedabad, Chandigarh &amp; 19,000+ pincodes.</p>
+              </div>
+
+              <div class="space-y-4 text-sm">
+                <div class="bg-white border border-borderWarm rounded-xl p-5 shadow-soft">
+                  <h4 class="font-display text-lg text-espresso mb-1">Design Studio Address</h4>
+                  <p class="text-muted">KalaAangan Artisanal Decor Studio<br>Plot 42, Mehrauli-Gurgaon Road, Sultanpur<br>New Delhi — 110030</p>
+                </div>
+                <div class="bg-white border border-borderWarm rounded-xl p-5 shadow-soft">
+                  <h4 class="font-display text-lg text-espresso mb-1">Care &amp; Styling Helpline</h4>
+                  <p class="text-muted">+91 98110 44290<br>Monday – Saturday, 10:00 AM – 7:00 PM IST</p>
+                </div>
+                <div class="bg-white border border-borderWarm rounded-xl p-5 shadow-soft">
+                  <h4 class="font-display text-lg text-espresso mb-1">Concierge &amp; Bulk Gifting</h4>
+                  <p class="text-muted">concierge@kalaaangan.in<br>gifting@kalaaangan.in (Housewarmings &amp; Corporate)</p>
+                </div>
+                <div class="bg-ivoryWarm border-l-4 border-brass rounded-lg p-5">
+                  <h4 class="font-display text-lg text-espresso mb-1">Claiming the 20% First-Order Offer?</h4>
+                  <p class="text-muted mb-2">Reserve your handcrafted piece directly on our launch campaign page for priority dispatch.</p>
+                  <button type="button" onclick="navigateTo('landing')" class="text-brassDark font-semibold hover:underline cursor-pointer">Go to 20% Off Offer Page &rarr;</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-white border border-borderWarm rounded-2xl p-6 sm:p-9 shadow-soft">
+              <h3 class="font-display text-2xl text-espresso mb-5">Send Us a Message</h3>
+              <form id="contactForm" onsubmit="handleContactSubmit(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="c_name" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Full Name *</label>
+                    <input id="c_name" name="fullName" type="text" required minlength="2" placeholder="Your full name" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-ivory/40 text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                  </div>
+                  <div>
+                    <label for="c_email" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Email Address *</label>
+                    <input id="c_email" name="email" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-ivory/40 text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="c_phone" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Phone Number (Optional)</label>
+                    <input id="c_phone" name="phone" type="tel" placeholder="10-digit Indian mobile" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-ivory/40 text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                  </div>
+                  <div>
+                    <label for="c_subject" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Inquiry Type *</label>
+                    <select id="c_subject" name="subject" required class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-ivory/40 text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                      <option value="Product & Dimension Advice">Product &amp; Dimension Advice</option>
+                      <option value="Order & Delivery Support">Order &amp; Delivery Support</option>
+                      <option value="Housewarming / Festive Bulk Gifting">Housewarming / Festive Bulk Gifting</option>
+                      <option value="Interior Designer Trade Partnership">Interior Designer Trade Partnership</option>
+                      <option value="General Inquiry">General Inquiry</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="c_message" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Your Message *</label>
+                  <textarea id="c_message" name="message" rows="5" required minlength="10" placeholder="Tell us about your room, dimensions, or gifting requirements..." class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 bg-ivory/40 text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-brass hover:bg-brassDark text-white font-semibold py-3.5 px-5 rounded-lg shadow-sm transition-colors cursor-pointer">
+                  Submit Message
+                </button>
+                <div id="contactFeedback"></div>
+              </form>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    /* --- VIEW 7: FUNCTIONAL SESSION-GATED ADMIN PANEL --- */
+    function renderAdminView() {
+      const isAuthed = sessionStorage.getItem(STORAGE_KEYS.ADMIN_AUTH) === 'true';
+
+      if (!isAuthed) {
+        return `
+          <div class="min-h-screen bg-ivoryWarm flex items-center justify-center p-4">
+            <div class="bg-white border border-borderWarm border-t-4 border-t-brass rounded-2xl p-8 max-w-md w-full shadow-elevated">
+              <div class="flex items-center justify-center gap-3 mb-6">
+                <span class="w-10 h-10 rounded-full bg-espresso text-brass border border-brass flex items-center justify-center font-display font-bold">KA</span>
+                <div>
+                  <strong class="block font-display text-2xl text-espresso leading-none">KalaAangan</strong>
+                  <span class="text-xs text-muted">Admin Control Panel</span>
+                </div>
+              </div>
+
+              <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+                <div>
+                  <label for="adminUser" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Username</label>
+                  <input id="adminUser" name="username" type="text" required value="admin" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                </div>
+                <div>
+                  <label for="adminPass" class="block text-xs font-bold uppercase tracking-wide mb-1.5">Password</label>
+                  <input id="adminPass" name="password" type="password" required placeholder="Enter password" class="w-full px-3.5 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-brass focus:ring-2 focus:ring-brass/25">
+                </div>
+                <div id="adminLoginError"></div>
+                <button type="submit" class="w-full bg-brass hover:bg-brassDark text-white font-semibold py-3 rounded-lg transition-colors cursor-pointer">
+                  Sign In to Dashboard
+                </button>
+              </form>
+
+              <div class="mt-5 p-3.5 rounded-lg bg-ivoryWarm border border-borderWarm text-xs text-center text-muted">
+                Default Credentials: <code class="font-bold text-espresso">admin</code> / <code class="font-bold text-espresso">KalaAangan@2026</code>
+                <div class="mt-2">
+                  <button type="button" onclick="fillDemoAdminCreds()" class="text-brassDark font-semibold underline cursor-pointer">Auto-fill credentials</button>
+                </div>
+              </div>
+
+              <div class="text-center mt-4">
+                <button type="button" onclick="navigateTo('home')" class="text-xs text-muted hover:text-espresso underline cursor-pointer">&larr; Return to KalaAangan Storefront</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      const leads = getStored(STORAGE_KEYS.LEADS);
+      const conversions = getStored(STORAGE_KEYS.CONVERSIONS);
+      const contacts = getStored(STORAGE_KEYS.CONTACTS);
+      const confirmedCount = conversions.filter((c) => c.status === 'Confirmed').length;
+
+      return `
+        <div class="min-h-screen bg-[#F4EFE8] pb-16">
+          <!-- Admin Topbar -->
+          <div class="bg-espresso text-ivory border-b-2 border-brass py-4 px-4 sm:px-6 lg:px-8 sticky top-0 z-30">
+            <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <strong class="font-display text-xl text-ivory block leading-none">KalaAangan Admin Console</strong>
+                <span class="text-xs text-brass">Live Leads, Order Reservations &amp; Store Catalog</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <button type="button" onclick="navigateTo('home')" class="border border-ivory/40 hover:bg-ivory hover:text-espresso text-ivory text-xs sm:text-sm font-semibold px-4 py-2 rounded-lg transition-colors cursor-pointer">
+                  View Storefront
+                </button>
+                <button type="button" onclick="handleAdminLogout()" class="bg-brass hover:bg-brassDark text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-lg transition-colors cursor-pointer">
+                  Logout
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 space-y-7">
+
+            <!-- KPI Cards -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+              <div class="bg-white border border-borderWarm border-l-4 border-l-brass rounded-xl p-4 shadow-soft">
+                <span class="text-xs text-muted block">Total Leads</span>
+                <strong class="font-display text-3xl text-espresso">${leads.length}</strong>
+              </div>
+              <div class="bg-white border border-borderWarm border-l-4 border-l-brass rounded-xl p-4 shadow-soft">
+                <span class="text-xs text-muted block">Order Reservations</span>
+                <strong class="font-display text-3xl text-espresso">${conversions.length}</strong>
+              </div>
+              <div class="bg-white border border-borderWarm border-l-4 border-l-emerald-600 rounded-xl p-4 shadow-soft">
+                <span class="text-xs text-muted block">Confirmed Orders</span>
+                <strong class="font-display text-3xl text-emerald-700">${confirmedCount}</strong>
+              </div>
+              <div class="bg-white border border-borderWarm border-l-4 border-l-espresso rounded-xl p-4 shadow-soft">
+                <span class="text-xs text-muted block">Catalog Artifacts</span>
+                <strong class="font-display text-3xl text-espresso">${PRODUCTS.length}</strong>
+              </div>
+              <div class="bg-white border border-borderWarm border-l-4 border-l-espresso rounded-xl p-4 shadow-soft col-span-2 sm:col-span-1">
+                <span class="text-xs text-muted block">SEO Blog Posts</span>
+                <strong class="font-display text-3xl text-espresso">${BLOG_POSTS.length}</strong>
+              </div>
+            </div>
+
+            <!-- 1. CONVERSION / ORDER RESERVATIONS TABLE -->
+            <section class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-soft">
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <div>
+                  <h2 class="font-display text-2xl text-espresso">Conversion &amp; Order Reservations</h2>
+                  <p class="text-xs text-muted">Captured from the 20% Off Campaign Page. Toggle status between Pending and Confirmed.</p>
+                </div>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm min-w-[760px]">
+                  <thead>
+                    <tr class="bg-ivory text-xs uppercase tracking-wider text-muted border-b border-borderWarm">
+                      <th class="py-3 px-3">Order Ref</th>
+                      <th class="py-3 px-3">Customer</th>
+                      <th class="py-3 px-3">Artifact &amp; Size</th>
+                      <th class="py-3 px-3">City / Pincode</th>
+                      <th class="py-3 px-3">Payment</th>
+                      <th class="py-3 px-3">Date</th>
+                      <th class="py-3 px-3">Status &amp; Action</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-borderWarm">
+                    ${conversions.map((c) => {
+                      const isConf = c.status === 'Confirmed';
+                      return `
+                        <tr class="hover:bg-ivory/60">
+                          <td class="py-3 px-3 font-mono font-bold text-espresso">${esc(c.orderRef)}</td>
+                          <td class="py-3 px-3">
+                            <strong class="block text-espresso">${esc(c.fullName)}</strong>
+                            <span class="text-xs text-muted">${esc(c.phone)} &bull; ${esc(c.email)}</span>
+                          </td>
+                          <td class="py-3 px-3">
+                            <span class="block font-medium text-espresso">${esc(c.itemName)}</span>
+                            <span class="text-xs text-muted">${esc(c.category)} &bull; <strong class="text-brassDark">${esc(c.sizeVariant)}</strong></span>
+                          </td>
+                          <td class="py-3 px-3">${esc(c.cityPincode)}</td>
+                          <td class="py-3 px-3 text-xs font-medium">${esc(c.paymentPreference)}</td>
+                          <td class="py-3 px-3 text-xs text-muted">${esc(c.createdAt)}</td>
+                          <td class="py-3 px-3">
+                            <div class="flex flex-wrap items-center gap-2">
+                              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${isConf ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">
+                                ${esc(c.status)}
+                              </span>
+                              <button type="button" onclick="toggleOrderStatus(${c.id})" class="text-xs font-semibold bg-ivoryWarm hover:bg-espresso hover:text-ivory border border-borderWarm px-2.5 py-1 rounded transition-colors cursor-pointer">
+                                Mark ${isConf ? 'Pending' : 'Confirmed'}
+                              </button>
+                            </div>
+                          </td>
+                        </tr>
+                      `;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- 2. LEAD GENERATION SUBMISSIONS TABLE + CSV EXPORT -->
+            <section class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-soft">
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <div>
+                  <h2 class="font-display text-2xl text-espresso">Lead Generation Submissions (Lookbook + KALA15)</h2>
+                  <p class="text-xs text-muted">Captured from Homepage and Styling Journal pages.</p>
+                </div>
+                <button type="button" onclick="exportLeadsCSV()" class="bg-brass hover:bg-brassDark text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-lg transition-colors cursor-pointer">
+                  Export Leads CSV
+                </button>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm min-w-[680px]">
+                  <thead>
+                    <tr class="bg-ivory text-xs uppercase tracking-wider text-muted border-b border-borderWarm">
+                      <th class="py-3 px-3">Full Name</th>
+                      <th class="py-3 px-3">Email</th>
+                      <th class="py-3 px-3">Decor Style Preference</th>
+                      <th class="py-3 px-3">Source Page</th>
+                      <th class="py-3 px-3">Code</th>
+                      <th class="py-3 px-3">Submitted At</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-borderWarm">
+                    ${leads.map((l) => `
+                      <tr class="hover:bg-ivory/60">
+                        <td class="py-3 px-3 font-semibold text-espresso">${esc(l.fullName)}</td>
+                        <td class="py-3 px-3">${esc(l.email)}</td>
+                        <td class="py-3 px-3">${esc(l.stylePreference)}</td>
+                        <td class="py-3 px-3 text-xs font-mono text-muted">${esc(l.sourcePage)}</td>
+                        <td class="py-3 px-3"><span class="bg-espresso text-brass font-mono text-xs font-bold px-2 py-0.5 rounded">${esc(l.promoCode)}</span></td>
+                        <td class="py-3 px-3 text-xs text-muted">${esc(l.createdAt)}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- 3. CONTACT INQUIRIES -->
+            <section class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-soft">
+              <div class="mb-4">
+                <h2 class="font-display text-2xl text-espresso">Contact &amp; Gifting Inquiries (${contacts.length})</h2>
+                <p class="text-xs text-muted">Messages submitted via the Contact page.</p>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm min-w-[640px]">
+                  <thead>
+                    <tr class="bg-ivory text-xs uppercase tracking-wider text-muted border-b border-borderWarm">
+                      <th class="py-3 px-3">Sender</th>
+                      <th class="py-3 px-3">Subject</th>
+                      <th class="py-3 px-3">Message</th>
+                      <th class="py-3 px-3">Date</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-borderWarm">
+                    ${contacts.map((m) => `
+                      <tr class="hover:bg-ivory/60">
+                        <td class="py-3 px-3">
+                          <strong class="block text-espresso">${esc(m.fullName)}</strong>
+                          <span class="text-xs text-muted">${esc(m.email)}${m.phone ? ' &bull; ' + esc(m.phone) : ''}</span>
+                        </td>
+                        <td class="py-3 px-3 font-medium">${esc(m.subject)}</td>
+                        <td class="py-3 px-3 text-muted max-w-md">${esc(m.message)}</td>
+                        <td class="py-3 px-3 text-xs text-muted whitespace-nowrap">${esc(m.createdAt)}</td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- 4. QUICK VIEW: PRODUCTS & BLOG POSTS -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <section class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-soft">
+                <h2 class="font-display text-xl text-espresso mb-4">Products Quick View (${PRODUCTS.length})</h2>
+                <div class="overflow-x-auto max-h-80 overflow-y-auto">
+                  <table class="w-full text-left border-collapse text-sm">
+                    <thead class="sticky top-0 bg-ivory text-xs uppercase text-muted border-b border-borderWarm">
+                      <tr><th class="py-2.5 px-2">Artifact</th><th class="py-2.5 px-2">Category</th><th class="py-2.5 px-2">Price</th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-borderWarm">
+                      ${PRODUCTS.map((p) => `
+                        <tr>
+                          <td class="py-2.5 px-2"><strong class="block text-espresso">${esc(p.name)}</strong><span class="text-xs text-muted">${esc(p.origin)}</span></td>
+                          <td class="py-2.5 px-2 text-xs">${esc(p.category)}</td>
+                          <td class="py-2.5 px-2 font-semibold">${formatINR(p.price)}</td>
+                        </tr>
+                      `).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+
+              <section class="bg-white border border-borderWarm rounded-2xl p-5 sm:p-6 shadow-soft">
+                <h2 class="font-display text-xl text-espresso mb-4">Published SEO Blog Posts (${BLOG_POSTS.length})</h2>
+                <div class="space-y-3">
+                  ${BLOG_POSTS.map((b) => `
+                    <div class="p-4 rounded-xl bg-ivory border border-borderWarm">
+                      <span class="text-xs font-semibold text-brassDark">${esc(b.category)} &bull; ${esc(b.readTime)} &bull; ${esc(b.date)}</span>
+                      <h3 class="font-display text-base text-espresso mt-1 mb-2">${esc(b.title)}</h3>
+                      <button type="button" onclick="navigateTo('blog-post', { slug: '${b.slug}' })" class="text-xs font-semibold text-brassDark underline cursor-pointer">Open Article &rarr;</button>
+                    </div>
+                  `).join('')}
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* -------------------------------------------------------------------------
+       8. INTERACTIVE CONTROLLERS (Filters, Modal, Forms, Timer, FAQ, Admin)
+       ------------------------------------------------------------------------- */
+    function setCategoryFilter(category) {
+      state.categoryFilter = category;
+      renderCurrentView();
+    }
+
+    function handleSearchInput(val) {
+      state.searchQuery = val;
+      const grid = document.getElementById('collectionsGrid');
+      const countEl = document.getElementById('collectionsCount');
+      if (!grid) return;
+
+      const q = val.trim().toLowerCase();
+      const filtered = PRODUCTS.filter((p) => {
+        const matchCat = state.categoryFilter === 'All' || p.category === state.categoryFilter;
+        const matchQuery = !q || `${p.name} ${p.category} ${p.badge} ${p.origin} ${p.material} ${p.shortDesc}`.toLowerCase().includes(q);
+        return matchCat && matchQuery;
+      });
+
+      if (countEl) {
+        countEl.innerHTML = `Showing <strong class="text-espresso">${filtered.length}</strong> handcrafted artifact${filtered.length === 1 ? '' : 's'}` +
+          (state.categoryFilter !== 'All' ? ` in <strong class="text-brassDark">${esc(state.categoryFilter)}</strong>` : '');
+      }
+
+      grid.innerHTML = filtered.length > 0
+        ? filtered.map(renderProductCardHTML).join('')
+        : `<div class="col-span-full bg-white border border-borderWarm rounded-xl p-10 text-center">
+            <p class="font-display text-xl text-espresso mb-2">No artifacts match "${esc(val)}"</p>
+            <button type="button" onclick="resetCatalogFilters()" class="bg-brass text-white text-sm font-semibold px-5 py-2.5 rounded-lg cursor-pointer mt-2">Reset Filters</button>
+          </div>`;
+    }
+
+    function resetCatalogFilters() {
+      state.categoryFilter = 'All';
+      state.searchQuery = '';
+      renderCurrentView();
+    }
+
+    function reserveProduct(productId) {
+      closeProductModal();
+      navigateTo('landing', { itemId: productId });
+      setTimeout(scrollToReserveForm, 120);
+    }
+
+    /* Quick View + Dimensions & Care Modal */
+    function openProductModal(productId) {
+      const p = PRODUCTS.find((item) => item.id === productId);
+      if (!p) return;
+
+      const modal = document.getElementById('productModal');
+      const body = document.getElementById('modalBody');
+
+      const dimCards = Object.entries(p.dimensions).map(([tier, spec]) => `
+        <div class="bg-white border border-borderWarm rounded-lg p-2.5 text-xs">
+          <strong class="block text-brassDark">${esc(tier)}</strong>
+          <span class="text-espresso">${esc(spec)}</span>
+        </div>
+      `).join('');
+
+      body.innerHTML = `
+        <div class="relative bg-ivoryWarm min-h-[280px] md:min-h-full">
+          <img src="${esc(p.image)}" alt="${esc(p.name)}" onerror="this.onerror=null;this.src='${fallbackImg(p.name)}'" class="w-full h-full object-cover">
+          <span class="absolute top-4 left-4 bg-espresso/90 text-ivory text-xs font-semibold px-3 py-1 rounded border-l-2 border-brass">${esc(p.badge)}</span>
+        </div>
+
+        <div class="p-6 sm:p-7 flex flex-col justify-between space-y-4">
+          <div class="space-y-3.5">
+            <p class="text-xs font-semibold uppercase tracking-wider text-brassDark">${esc(p.category)} &bull; ${esc(p.origin)}</p>
+            <h2 id="modalTitle" class="font-display text-2xl sm:text-3xl text-espresso leading-tight">${esc(p.name)}</h2>
+
+            <div class="flex flex-wrap items-baseline gap-2.5">
+              <span class="text-2xl font-bold text-espresso">${formatINR(p.price)}</span>
+              <span class="text-sm text-muted line-through">${formatINR(p.mrp)}</span>
+              <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">Incl. Insured Packaging &amp; GST</span>
+            </div>
+
+            <p class="text-sm text-muted leading-relaxed">${esc(p.description)}</p>
+
+            <div class="bg-white border border-borderWarm rounded-lg p-3 text-xs space-y-1.5">
+              <div class="flex justify-between gap-2"><strong class="text-espresso">Material:</strong><span class="text-muted text-right">${esc(p.material)}</span></div>
+              <div class="flex justify-between gap-2"><strong class="text-espresso">Craft Origin:</strong><span class="text-muted text-right">${esc(p.origin)}</span></div>
+            </div>
+
+            <div>
+              <h4 class="font-display text-base text-espresso mb-2">Dimensions &amp; Size Guide</h4>
+              <div class="grid grid-cols-2 gap-2">${dimCards}</div>
+            </div>
+
+            <div class="bg-ivoryWarm rounded-lg p-3.5 border border-borderWarm">
+              <h4 class="font-display text-sm font-semibold text-espresso mb-1">Artisan Care Guide</h4>
+              <p class="text-xs text-muted leading-relaxed">${esc(p.careGuide)}</p>
+            </div>
+          </div>
+
+          <button type="button" onclick="reserveProduct(${p.id})" class="w-full bg-brass hover:bg-brassDark text-white font-semibold py-3.5 px-4 rounded-lg shadow-sm transition-colors cursor-pointer">
+            Claim 20% Off &amp; Reserve This Artifact
+          </button>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById('productModal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    document.getElementById('productModal').addEventListener('click', (e) => {
+      if (e.target.id === 'productModal') closeProductModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeProductModal();
+    });
+
+    /* Lead Generation Form Handler */
+    function handleLeadSubmit(e, sourcePage) {
+      e.preventDefault();
+      const form = e.target;
+      const feedback = form.querySelector('.lead-feedback');
+      const fullName = form.fullName.value.trim();
+      const email = form.email.value.trim().toLowerCase();
+      const stylePreference = form.stylePreference.value;
+
+      if (fullName.length < 2 || !email.includes('@') || !stylePreference) {
+        feedback.innerHTML = '<div class="mt-3 p-3 rounded-lg bg-red-50 border border-red-200 text-red-800 text-xs font-medium">Please complete all required fields with a valid email address.</div>';
+        return;
+      }
+
+      const leads = getStored(STORAGE_KEYS.LEADS);
+      leads.unshift({
+        id: Date.now(),
+        fullName,
+        email,
+        stylePreference,
+        sourcePage,
+        promoCode: 'KALA15',
+        createdAt: nowFormatted()
+      });
+      setStored(STORAGE_KEYS.LEADS, leads);
+
+      form.reset();
+      feedback.innerHTML = `
+        <div class="mt-3 p-4 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm space-y-2">
+          <p><strong>Welcome, ${esc(fullName)}!</strong> Your 2026 Indian Home Styling Lookbook access is unlocked.</p>
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <span class="bg-espresso text-brass font-mono font-bold px-3 py-1.5 rounded tracking-widest">KALA15</span>
+            <button type="button" onclick="copyTextSafe('KALA15')" class="text-xs font-semibold underline text-emerald-800 hover:text-espresso cursor-pointer">Copy 15% Off Code</button>
+          </div>
+        </div>
+      `;
+      showToast('Lookbook unlocked! Welcome code: KALA15');
+    }
+
+    /* Conversion / Order Reservation Form Handler */
+    function syncLandingItemsByCategory(cat) {
+      const itemSel = document.getElementById('conv_item');
+      if (!itemSel) return;
+      itemSel.value = '';
+      Array.from(itemSel.options).forEach((opt) => {
+        if (!opt.dataset.category) return;
+        const match = !cat || opt.dataset.category === cat;
+        opt.hidden = !match;
+        opt.disabled = !match;
+      });
+    }
+
+    function syncLandingCategoryFromItem(itemSel) {
+      const opt = itemSel.options[itemSel.selectedIndex];
+      const catSel = document.getElementById('conv_category');
+      if (opt && opt.dataset.category && catSel) {
+        catSel.value = opt.dataset.category;
+      }
+    }
+
+    function handleConversionSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const feedback = document.getElementById('conversionFeedback');
+
+      const fullName = form.fullName.value.trim();
+      const email = form.email.value.trim().toLowerCase();
+      const phone = form.phone.value.replace(/\D/g, '');
+      const category = form.category.value;
+      const itemName = form.itemName.value;
+      const sizeVariant = form.sizeVariant.value;
+      const cityPincode = form.cityPincode.value.trim();
+      const paymentPreference = form.paymentPreference.value;
+
+      if (!/^[6-9][0-9]{9}$/.test(phone)) {
+        feedback.innerHTML = '<div class="mt-3 p-3 rounded-lg bg-red-50 border border-red-200 text-red-800 text-xs font-medium">Please enter a valid 10-digit Indian mobile number starting with 6–9.</div>';
+        return;
+      }
+
+      const rand4 = Math.floor(1000 + Math.random() * 9000);
+      const orderRef = `KA-2026-${rand4}`;
+
+      const conversions = getStored(STORAGE_KEYS.CONVERSIONS);
+      conversions.unshift({
+        id: Date.now(),
+        orderRef,
+        fullName,
+        email,
+        phone,
+        category,
+        itemName,
+        sizeVariant,
+        cityPincode,
+        paymentPreference,
+        status: 'Pending',
+        createdAt: nowFormatted()
+      });
+      setStored(STORAGE_KEYS.CONVERSIONS, conversions);
+
+      form.reset();
+      feedback.innerHTML = `
+        <div class="mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm space-y-2">
+          <p><strong>Reservation Confirmed!</strong> Your Flat 20% Off &amp; Free Insured Shipping are locked in for <strong>${esc(itemName)} (${esc(sizeVariant)})</strong>.</p>
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <span class="bg-espresso text-brass font-mono font-bold px-3 py-1.5 rounded tracking-wider">REF: ${orderRef}</span>
+            <button type="button" onclick="copyTextSafe('${orderRef}')" class="text-xs font-semibold underline text-emerald-800 hover:text-espresso cursor-pointer">Copy Reference ID</button>
+          </div>
+          <p class="text-xs text-emerald-800">Our concierge will call <strong>${esc(phone)}</strong> shortly to confirm dispatch (${esc(paymentPreference)}).</p>
+        </div>
+      `;
+      showToast(`Order Reserved! Ref ID: ${orderRef}`);
+    }
+
+    /* Contact Form Handler */
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const feedback = document.getElementById('contactFeedback');
+
+      const entry = {
+        id: Date.now(),
+        fullName: form.fullName.value.trim(),
+        email: form.email.value.trim().toLowerCase(),
+        phone: form.phone.value.trim(),
+        subject: form.subject.value,
+        message: form.message.value.trim(),
+        createdAt: nowFormatted()
+      };
+
+      const list = getStored(STORAGE_KEYS.CONTACTS);
+      list.unshift(entry);
+      setStored(STORAGE_KEYS.CONTACTS, list);
+
+      form.reset();
+      feedback.innerHTML = `
+        <div class="mt-3 p-4 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm">
+          <strong>Thank you, ${esc(entry.fullName)}!</strong> Your inquiry has been logged securely with our Delhi NCR concierge desk. We will respond within 24 hours.
+        </div>
+      `;
+      showToast('Inquiry received by KalaAangan Concierge!');
+    }
+
+    /* Live Countdown Timer for Landing Page */
+    function startCountdownTimer() {
+      let deadline = Number(localStorage.getItem(STORAGE_KEYS.DEADLINE));
+      const now = Date.now();
+      if (!deadline || deadline < now + 60000) {
+        deadline = now + (6 * 3600 + 42 * 60 + 19) * 1000;
+        localStorage.setItem(STORAGE_KEYS.DEADLINE, String(deadline));
+      }
+
+      function tick() {
+        const hrsEl = document.getElementById('cdHours');
+        const minsEl = document.getElementById('cdMins');
+        const secsEl = document.getElementById('cdSecs');
+        if (!hrsEl || !minsEl || !secsEl) return;
+
+        const diff = Math.max(0, deadline - Date.now());
+        hrsEl.textContent = String(Math.floor(diff / 3600000)).padStart(2, '0');
+        minsEl.textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+        secsEl.textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+      }
+
+      tick();
+      state.countdownInterval = setInterval(tick, 1000);
+    }
+
+    /* FAQ Accordion */
+    function toggleFaq(idx) {
+      const btn = document.getElementById(`faqBtn_${idx}`);
+      const ans = document.getElementById(`faqAns_${idx}`);
+      const icon = document.getElementById(`faqIcon_${idx}`);
+      if (!btn || !ans) return;
+
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      ans.classList.toggle('hidden', isOpen);
+      icon.classList.toggle('rotate-45', !isOpen);
+    }
+
+    /* Admin Authentication, Status Toggle & Real CSV Export */
+    function fillDemoAdminCreds() {
+      const u = document.getElementById('adminUser');
+      const p = document.getElementById('adminPass');
+      if (u) u.value = 'admin';
+      if (p) p.value = 'KalaAangan@2026';
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const u = e.target.username.value.trim();
+      const p = e.target.password.value;
+      const errBox = document.getElementById('adminLoginError');
+
+      if (u === 'admin' && p === 'KalaAangan@2026') {
+        sessionStorage.setItem(STORAGE_KEYS.ADMIN_AUTH, 'true');
+        showToast('Signed in to KalaAangan Admin Console');
+        renderCurrentView();
+      } else if (errBox) {
+        errBox.innerHTML = '<div class="p-3 rounded-lg bg-red-50 border border-red-200 text-red-800 text-xs font-medium">Invalid username or password. Use admin / KalaAangan@2026.</div>';
+      }
+    }
+
+    function handleAdminLogout() {
+      sessionStorage.removeItem(STORAGE_KEYS.ADMIN_AUTH);
+      showToast('Logged out of Admin Console');
+      renderCurrentView();
+    }
+
+    function toggleOrderStatus(orderId) {
+      const conversions = getStored(STORAGE_KEYS.CONVERSIONS);
+      const updated = conversions.map((c) => {
+        if (c.id === orderId) {
+          return { ...c, status: c.status === 'Confirmed' ? 'Pending' : 'Confirmed' };
+        }
+        return c;
+      });
+      setStored(STORAGE_KEYS.CONVERSIONS, updated);
+      showToast('Order reservation status updated');
+      renderCurrentView();
+    }
+
+    function exportLeadsCSV() {
+      const leads = getStored(STORAGE_KEYS.LEADS);
+      const headers = ['ID', 'Full Name', 'Email', 'Decor Style Preference', 'Source Page', 'Promo Code', 'Submitted At'];
+      const csvRows = [headers.join(',')];
+
+      leads.forEach((l) => {
+        const row = [l.id, l.fullName, l.email, l.stylePreference, l.sourcePage, l.promoCode, l.createdAt]
+          .map((cell) => `"${String(cell ?? '').replace(/"/g, '""')}"`);
+        csvRows.push(row.join(','));
+      });
+
+      const blob = new Blob([csvRows.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `kalaaangan-leads-${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('Exported Leads CSV successfully!');
+    }
+
+    /* -------------------------------------------------------------------------
+       9. BOOTSTRAP APPLICATION
+       ------------------------------------------------------------------------- */
+    window.addEventListener('DOMContentLoaded', () => {
+      seedInitialStorage();
+      navigateTo('home');
+    });
+  </script>
+</body>
+</html>
